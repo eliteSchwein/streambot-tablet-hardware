@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Streamding_CM5")(type "KiCad")(uri "${KIPRJMOD}/streamding-cm5.kicad_sym")(options "")(descr "CM5 carrier receptacles"))
+	(lib (name "Streamding_Power")(type "KiCad")(uri "${KIPRJMOD}/streamding-power.kicad_sym")(options "")(descr "Battery and power management symbols"))
+)
