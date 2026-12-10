@@ -894,7 +894,7 @@
       "model_mode": 0,
       "workbook_filename": ""
     },
-    "page_layout_descr_file": "kicad-embed://kicad_drawing_sheet_schematic.kicad_wks",
+    "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
     "space_save_all_events": true,
@@ -924,19 +924,47 @@
     ],
     [
       "144d5c9d-f374-45cc-8075-e46cd2b90a7a",
-      "MCU"
+      "rp2350"
     ],
     [
       "27ca6b9c-6723-44b1-af54-0cac2b93bf9f",
-      "CM5"
+      "cm5"
     ],
     [
       "c342e41f-1425-4a1d-855b-c9d271da9aa5",
-      "USB_C"
+      "usb_pd"
     ],
     [
       "70179888-c451-4bad-a35b-1ba68ae72cf0",
-      "BATTERY_POWER"
+      "battery_protection"
+    ],
+    [
+      "8d925f6e-d6a9-4172-8990-52541a0e1152",
+      "battery_charger"
+    ],
+    [
+      "48523a65-c4c3-4bc4-a5e8-5e863b6b8202",
+      "m2_wifi"
+    ],
+    [
+      "46f2dee5-28bc-4c50-aefb-dbed5e7b14ff",
+      "usb_hub"
+    ],
+    [
+      "3bfca8de-b208-4155-b8c3-2a73c69710f6",
+      "framework_slot_1"
+    ],
+    [
+      "2eac528f-9022-4420-9399-d3cef09e304d",
+      "framework_slot_2"
+    ],
+    [
+      "9ee6a25d-ef42-4e2a-be82-423a50bae6bb",
+      "usb_hub_power"
+    ],
+    [
+      "a6f9a9c4-0296-4f97-9a13-3262864801cf",
+      "framework_power"
     ]
   ],
   "text_variables": {},
