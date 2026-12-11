@@ -301,7 +301,7 @@
 				(pin input line
 					(at 25.4 2.54 180)
 					(length 2.54)
-					(name "PCM_IN/I2S_SD_IN"
+					(name "PCM_OUT/I2S_SD_OUT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -337,7 +337,7 @@
 				(pin output line
 					(at 25.4 0 180)
 					(length 2.54)
-					(name "PCM_OUT/I2S_SD_OUT"
+					(name "PCM_IN/I2S_SD_IN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -482,7 +482,7 @@
 				(pin input line
 					(at 25.4 -7.62 180)
 					(length 2.54)
-					(name "UART_RXD"
+					(name "UART_TXD"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -518,7 +518,7 @@
 				(pin output line
 					(at 25.4 -10.16 180)
 					(length 2.54)
-					(name "UART_TXD"
+					(name "UART_RXD"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -555,7 +555,7 @@
 				(pin input line
 					(at 25.4 -12.7 180)
 					(length 2.54)
-					(name "UART_CTS"
+					(name "UART_RTS"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -591,7 +591,7 @@
 				(pin output line
 					(at 25.4 -15.24 180)
 					(length 2.54)
-					(name "UART_RTS"
+					(name "UART_CTS"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2506,10 +2506,150 @@
 		)
 		(embedded_fonts no)
 	)
+
+		(symbol "power:+3V3"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "+3V3_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "+3V3_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	)
 	(symbol (lib_id "Streamding_Power:M2_KeyE_2230") (at 127 105.41 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "c2985b98-4e7d-4e8a-a4ba-d9f47dd09856")
-		(property "Reference" "J14" (at 127 52.07 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "AX210NGW \u00b7 PCIe + USB" (at 127 54.61 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "J14" (at 110.49 48.26 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "M.2 Key E 2230" (at 110.49 50.8 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Connector_PCBEdge:TE_M.2_E_2x38-1MP_P0.5mm" (at 127 105.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "MPN" "2199230-4" (at 127 105.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "LCSC Part #" "C2977809" (at 127 105.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -2586,32 +2726,54 @@
 	)
 	(wire (pts (xy 127 153.67) (xy 127 158.75)) (stroke (width 0) (type default)) (uuid "d8b3e372-104d-495d-b049-39d329e244d6"))
 	(wire (pts (xy 127 57.15) (xy 127 52.07)) (stroke (width 0) (type default)) (uuid "8fe23fbf-7a87-4076-ba65-b051a2b5881b"))
-	(label "WIFI_3V3" (at 127 52.07 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "f1f7fe84-151f-4afa-b3d2-bb44effa9ac5"))
+	(symbol (lib_id "power:+3V3") (at 127 52.07 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "3d78fa37-18f2-4f09-966e-363aa085f7de")
+		(property "Reference" "#PWR9036" (at 127 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "WIFI_3V3" (at 127 46.99 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "8552e749-62a2-4a79-b660-a1127396719f"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/48523a65-c4c3-4bc4-a5e8-5e863b6b8202" (reference "#PWR9036") (unit 1))))
+	)
 	(wire (pts (xy 101.6 95.25) (xy 91.44 95.25)) (stroke (width 0) (type default)) (uuid "a2bfd906-6dbe-4131-b712-db5ab9958fae"))
 	(global_label "WIFI_USB_D+" (shape passive) (at 91.44 95.25 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "5114ce38-e4ad-407a-8664-b9e57eb2b4ba"))
 	(wire (pts (xy 101.6 97.79) (xy 91.44 97.79)) (stroke (width 0) (type default)) (uuid "ba4ad317-1e22-4e51-b7d5-b58899fce200"))
 	(global_label "WIFI_USB_D-" (shape passive) (at 91.44 97.79 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "d02d9856-8954-41be-8a00-10c2ad675680"))
 	(no_connect (at 152.4 125.73) (uuid "797a8240-ab08-409f-9c5c-1e1fe926506f"))
-	(no_connect (at 152.4 97.79) (uuid "0114e279-dde2-4049-91bc-1f954362d9be"))
-	(no_connect (at 101.6 118.11) (uuid "6e1b3f1b-061e-42f3-b4b7-e8e151d53167"))
-	(no_connect (at 152.4 100.33) (uuid "9b4f9c28-e693-495a-ab76-6b622d01459b"))
-	(no_connect (at 101.6 120.65) (uuid "f66823cc-e542-492d-83c5-d7ddbd6a8ad9"))
-	(no_connect (at 152.4 102.87) (uuid "bae9e459-2036-4493-9cd5-93f89aa8fcda"))
-	(no_connect (at 101.6 123.19) (uuid "9199957d-6fa3-4a09-a8f7-912c42fc4a0f"))
-	(no_connect (at 152.4 105.41) (uuid "7d2003a6-126c-428c-bbad-b3c4e2ce6e23"))
-	(no_connect (at 101.6 125.73) (uuid "f9f3cf02-90ca-4e18-8849-4f991ec46447"))
+	(wire (pts (xy 152.4 97.79) (xy 166.37 97.79)) (stroke (width 0) (type default)) (uuid "6b215b74-efca-4a06-b17c-1ab90864cd7a"))
+	(global_label "M2_PCM_CLK" (shape passive) (at 166.37 97.79 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "1aeade8c-c734-4de5-8169-976a417ada5f"))
+	(wire (pts (xy 101.6 118.11) (xy 87.63 118.11)) (stroke (width 0) (type default)) (uuid "70bbb47a-8f29-493f-9c88-3e1fa5845fc8"))
+	(global_label "M2_SDIO_CLK" (shape passive) (at 87.63 118.11 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "5abbf5e7-f5fc-49bc-a84f-1216d7e1ec7a"))
+	(wire (pts (xy 152.4 100.33) (xy 166.37 100.33)) (stroke (width 0) (type default)) (uuid "44340972-b2b7-4483-abbf-a50bb3d707ac"))
+	(global_label "M2_PCM_FS" (shape passive) (at 166.37 100.33 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "e1bb0edf-07ed-4410-9239-2ebfb4aecf84"))
+	(wire (pts (xy 101.6 120.65) (xy 87.63 120.65)) (stroke (width 0) (type default)) (uuid "88c9b437-2cd6-46d8-b65e-12e3a53c7611"))
+	(global_label "M2_SDIO_CMD" (shape passive) (at 87.63 120.65 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "4e36c811-e560-481d-ab52-3e7a5111f5ea"))
+	(wire (pts (xy 152.4 102.87) (xy 166.37 102.87)) (stroke (width 0) (type default)) (uuid "24176f44-9cab-4fbc-b7d0-a03c6a124eed"))
+	(global_label "M2_PCM_CARD_OUT" (shape passive) (at 166.37 102.87 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "c635ac11-4621-407e-aaed-83044296d28f"))
+	(wire (pts (xy 101.6 123.19) (xy 87.63 123.19)) (stroke (width 0) (type default)) (uuid "7d637eae-848b-4d84-ab55-572a7874e843"))
+	(global_label "M2_SDIO_D0" (shape passive) (at 87.63 123.19 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "af4f6d47-b7ac-4e19-8610-0032d06f802e"))
+	(wire (pts (xy 152.4 105.41) (xy 166.37 105.41)) (stroke (width 0) (type default)) (uuid "0d3842ae-ab51-4d8f-bebb-03175bb7e5d1"))
+	(global_label "M2_PCM_CARD_IN" (shape passive) (at 166.37 105.41 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "7e59c0d9-fb06-44e7-881d-61d98106867e"))
+	(wire (pts (xy 101.6 125.73) (xy 87.63 125.73)) (stroke (width 0) (type default)) (uuid "2c1e75f7-1957-401a-81e6-26b078cb9582"))
+	(global_label "M2_SDIO_D1" (shape passive) (at 87.63 125.73 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "7081f045-e0fb-4877-aaee-8d76b8108fc5"))
 	(no_connect (at 152.4 128.27) (uuid "78991621-d241-47e1-9540-6d993abe9fa5"))
-	(no_connect (at 101.6 128.27) (uuid "a27bc63d-ae4a-4186-b418-aea846cd5016"))
-	(no_connect (at 101.6 130.81) (uuid "db278860-e2a5-4a37-b01c-b50f8fa194c1"))
-	(no_connect (at 152.4 110.49) (uuid "1f8ce441-7aad-43a1-951f-ce141323ee83"))
-	(no_connect (at 101.6 133.35) (uuid "86d88b50-21fe-481c-a111-d5d1ee647346"))
-	(no_connect (at 152.4 113.03) (uuid "87275463-b27c-4503-80bd-1ac6c9dd5e8c"))
-	(no_connect (at 101.6 135.89) (uuid "255fcd5b-a58f-449d-95c8-9699db45777f"))
-	(no_connect (at 152.4 115.57) (uuid "ffa96a1f-5f9c-4d71-bc01-b57dc64667e7"))
-	(no_connect (at 152.4 118.11) (uuid "925fa255-4c69-4a8c-8b54-98c6382e5205"))
+	(wire (pts (xy 101.6 128.27) (xy 87.63 128.27)) (stroke (width 0) (type default)) (uuid "6d494a79-cb62-40d9-ae21-259e350e6c30"))
+	(global_label "M2_SDIO_D2" (shape passive) (at 87.63 128.27 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "d6391acb-3f3b-48f4-9104-9763930e5cea"))
+	(wire (pts (xy 101.6 130.81) (xy 87.63 130.81)) (stroke (width 0) (type default)) (uuid "02de584a-4da0-4fbd-846c-61da72b46629"))
+	(global_label "M2_SDIO_D3" (shape passive) (at 87.63 130.81 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "0dbe2b03-83d3-47ca-8147-cded517fadb0"))
+	(wire (pts (xy 152.4 110.49) (xy 166.37 110.49)) (stroke (width 0) (type default)) (uuid "8267bddb-2f68-465e-aad8-8ef29045927c"))
+	(global_label "M2_UART_WAKE_N" (shape passive) (at 166.37 110.49 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "b59ea237-b2bb-4fb3-ad64-1700feeda859"))
+	(wire (pts (xy 101.6 133.35) (xy 87.63 133.35)) (stroke (width 0) (type default)) (uuid "62677485-8ccf-474f-880e-7649e0d5cf71"))
+	(global_label "M2_SDIO_WAKE_N" (shape passive) (at 87.63 133.35 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "4ca2d8b6-6762-43b5-b8b3-1f60aca1a24d"))
+	(wire (pts (xy 152.4 113.03) (xy 166.37 113.03)) (stroke (width 0) (type default)) (uuid "19e0e377-6f3d-482d-8dea-bf68f854cd2d"))
+	(global_label "M2_UART_CARD_TX" (shape passive) (at 166.37 113.03 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "82d00543-756b-410b-bbb8-bd9fb5160363"))
+	(wire (pts (xy 101.6 135.89) (xy 87.63 135.89)) (stroke (width 0) (type default)) (uuid "78cddd61-7604-4e26-a006-a65d38d78bd8"))
+	(global_label "M2_SDIO_RESET_N" (shape passive) (at 87.63 135.89 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "bd32b52e-87cf-4ae3-aa03-9ec192de7016"))
+	(wire (pts (xy 152.4 115.57) (xy 166.37 115.57)) (stroke (width 0) (type default)) (uuid "6e08c826-a844-4a53-a769-e473372cc8ac"))
+	(global_label "M2_UART_CARD_RX" (shape passive) (at 166.37 115.57 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "e845526e-2521-4fe0-85e0-5bb172a5ac16"))
+	(wire (pts (xy 152.4 118.11) (xy 166.37 118.11)) (stroke (width 0) (type default)) (uuid "d4ed540d-33a0-48ea-9538-2f633ab84648"))
+	(global_label "M2_UART_CARD_RTS" (shape passive) (at 166.37 118.11 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "ffa3098e-29c9-4925-8208-42379d9e6fc9"))
 	(wire (pts (xy 101.6 72.39) (xy 91.44 72.39)) (stroke (width 0) (type default)) (uuid "05538fbd-89ef-4525-a590-6d2ebae0d7c2"))
 	(global_label "PCIE_TX_P" (shape passive) (at 91.44 72.39 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "e97ebf8e-148f-447b-8287-1d0c7704645c"))
-	(no_connect (at 152.4 120.65) (uuid "9f735c25-c087-4482-a39e-f0560bf77eed"))
+	(wire (pts (xy 152.4 120.65) (xy 166.37 120.65)) (stroke (width 0) (type default)) (uuid "afdbe5a1-c07d-4363-a051-b7aeb9d7a559"))
+	(global_label "M2_UART_CARD_CTS" (shape passive) (at 166.37 120.65 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "242de1ac-799c-4ec7-be5b-ff369813dd6d"))
 	(wire (pts (xy 101.6 74.93) (xy 91.44 74.93)) (stroke (width 0) (type default)) (uuid "67045583-b43e-4f55-89c8-6baee67a716d"))
 	(global_label "PCIE_TX_N" (shape passive) (at 91.44 74.93 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "d7361811-c83e-40ea-8151-4b1b4debe2db"))
 	(no_connect (at 152.4 67.31) (uuid "b8244744-b71a-4749-837b-65720dc95c5a"))
@@ -2640,11 +2802,14 @@
 	(global_label "PCIE_WAKE_N" (shape passive) (at 91.44 67.31 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "7cfc0b07-0a1f-4684-919f-96b4512ab592"))
 	(wire (pts (xy 152.4 87.63) (xy 162.56 87.63)) (stroke (width 0) (type default)) (uuid "96e93e64-a894-467b-931a-88e54179c9ab"))
 	(label "WIFI_RF_ENABLE" (at 162.56 87.63 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "1d7e8eb3-52b7-432d-9e9d-4e9f4e2aebcd"))
-	(no_connect (at 152.4 77.47) (uuid "c81823d9-2cd6-4c0a-a441-ea3818faf229"))
+	(wire (pts (xy 152.4 77.47) (xy 166.37 77.47)) (stroke (width 0) (type default)) (uuid "e845f29e-294b-4914-b7ac-491308c5bfb5"))
+	(global_label "M2_I2C_SDA" (shape passive) (at 166.37 77.47 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "c330aaf5-58fd-4495-bd91-b8cabc45fd15"))
 	(no_connect (at 101.6 82.55) (uuid "cde1bfd4-90b1-436e-b974-27c8561160fc"))
-	(no_connect (at 152.4 80.01) (uuid "2c84921e-e555-4973-b510-abb8aad23b56"))
+	(wire (pts (xy 152.4 80.01) (xy 166.37 80.01)) (stroke (width 0) (type default)) (uuid "1650da78-bad1-4846-aa9b-d4fb199e5988"))
+	(global_label "M2_I2C_SCL" (shape passive) (at 166.37 80.01 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "aa25571a-ca09-4ddb-a186-cd4c3e2bdf27"))
 	(no_connect (at 101.6 85.09) (uuid "e0f96a0d-efcc-4fa7-a13e-b7935e82d28e"))
-	(no_connect (at 152.4 82.55) (uuid "d72ebd9f-db30-4ac9-857c-facee288cb1f"))
+	(wire (pts (xy 152.4 82.55) (xy 166.37 82.55)) (stroke (width 0) (type default)) (uuid "259bd0c1-1083-48ac-9fe3-4f6abc3112cd"))
+	(global_label "M2_I2C_ALERT_N" (shape passive) (at 166.37 82.55 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "aa214fd7-c467-45e3-bee8-753971a46337"))
 	(no_connect (at 152.4 62.23) (uuid "f0608587-f85f-43ef-ae21-1f1854eac570"))
 	(no_connect (at 101.6 87.63) (uuid "a3d2cdd3-5690-4f26-b554-dacf6598d1ee"))
 	(no_connect (at 101.6 107.95) (uuid "101c5281-4e3e-409b-b086-4b169532fa25"))
@@ -2682,7 +2847,12 @@
 	(wire (pts (xy 313.69 91.44) (xy 302.26 91.44)) (stroke (width 0) (type default)) (uuid "02d23048-6b1a-49c0-bca4-4b705cfb5ef2"))
 	(label "U12_SW" (at 302.26 91.44 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "028e512f-a26a-420e-a70d-17759378472b"))
 	(wire (pts (xy 321.31 91.44) (xy 331.47 91.44)) (stroke (width 0) (type default)) (uuid "67c865b0-89e6-4f32-ab38-5bc4dfc5b1dd"))
-	(label "WIFI_3V3" (at 331.47 91.44 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "a4bb6e9b-73bf-4f55-8465-05616888f60d"))
+	(symbol (lib_id "power:+3V3") (at 331.47 91.44 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "35a023dd-2df1-45f1-bf5e-59ccb4e6fe83")
+		(property "Reference" "#PWR9037" (at 331.47 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "WIFI_3V3" (at 331.47 86.36 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "a1e54698-0b65-4713-b717-fc92f6288ac9"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/48523a65-c4c3-4bc4-a5e8-5e863b6b8202" (reference "#PWR9037") (unit 1))))
+	)
 	(symbol (lib_id "Device:C") (at 317.5 68.58 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "ccd7748e-1bd3-43aa-93cd-35f098d29273")
 		(property "Reference" "C72" (at 317.5 64.77 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "100n" (at 317.5 72.39 90) (effects (font (size 1.27 1.27))))
@@ -2744,7 +2914,12 @@
 	(wire (pts (xy 314.96 114.3) (xy 314.96 118.11)) (stroke (width 0) (type default)) (uuid "1188fe9b-31cf-4b43-9409-4c5010cb9ca3"))
 	(wire (pts (xy 314.96 125.73) (xy 314.96 129.54)) (stroke (width 0) (type default)) (uuid "255cf94b-6a34-4e57-89ab-f37695332427"))
 	(wire (pts (xy 292.1 114.3) (xy 314.96 114.3)) (stroke (width 0) (type default)) (uuid "58a74e7f-42a9-4b71-b877-0e80ea455bb2"))
-	(label "WIFI_3V3" (at 314.96 114.3 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "5ae2e6f0-e8e6-4fe6-b531-beabdf3d4be0"))
+	(symbol (lib_id "power:+3V3") (at 314.96 114.3 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "fb781bd6-4040-49a4-81f9-a6f2b8297978")
+		(property "Reference" "#PWR9038" (at 314.96 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "WIFI_3V3" (at 314.96 109.22 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "62239ae1-b2c2-4142-b28b-eefde066b684"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/48523a65-c4c3-4bc4-a5e8-5e863b6b8202" (reference "#PWR9038") (unit 1))))
+	)
 	(wire (pts (xy 292.1 129.54) (xy 314.96 129.54)) (stroke (width 0) (type default)) (uuid "dfc7b7a1-6513-4469-afd9-095ecfa4b784"))
 	(symbol (lib_id "power:GND") (at 314.96 129.54 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "8348b183-3951-4e52-9e9c-a1de8088d7fa")
 		(property "Reference" "#PWR8185" (at 314.96 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -2759,7 +2934,13 @@
 		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/48523a65-c4c3-4bc4-a5e8-5e863b6b8202" (reference "#FLG0203") (unit 1))))
 	)
 	(wire (pts (xy 370.84 134.62) (xy 370.84 139.7)) (stroke (width 0) (type default)) (uuid "2e229036-7fc2-4c26-b614-bae96644f281"))
-	(label "WIFI_3V3" (at 370.84 139.7 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "6ebf39c4-0499-453a-bbff-02c6fcad541b"))
+	(wire (pts (xy 370.84 139.7) (xy 389.89 139.7)) (stroke (width 0) (type default)) (uuid "2de91593-e0bb-4f66-82cd-9062d46b787d"))
+	(symbol (lib_id "power:+3V3") (at 389.89 139.7 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "b6010390-f939-4bb0-a8f8-0438b82ec7b6")
+		(property "Reference" "#PWR9039" (at 389.89 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "WIFI_3V3" (at 389.89 134.62 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "cb16033b-273f-4df3-becb-dd75bfb59b62"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/48523a65-c4c3-4bc4-a5e8-5e863b6b8202" (reference "#PWR9039") (unit 1))))
+	)
 	(text "Slot power and radio enable" (exclude_from_sim no) (at 226.06 50.8 0) (effects (font (size 1.52 1.52) (bold yes)) (justify left)) (uuid "f9bd7d46-d6f4-4cb3-901c-a1603a40b4b7"))
 	(symbol (lib_id "Device:R") (at 210.82 170.18 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "2bd1c0ca-d0f4-4cdd-8448-a0e91626ae9b")
 		(property "Reference" "R54" (at 215.9 168.91 0) (effects (font (size 1.27 1.27))))
@@ -2773,7 +2954,12 @@
 		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/48523a65-c4c3-4bc4-a5e8-5e863b6b8202" (reference "R54") (unit 1))))
 	)
 	(wire (pts (xy 210.82 166.37) (xy 210.82 160.02)) (stroke (width 0) (type default)) (uuid "e920a232-b22e-4c44-b1fd-41d83b67938c"))
-	(label "WIFI_3V3" (at 210.82 160.02 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "762b567e-58a5-47eb-b9d5-9496bca651f2"))
+	(symbol (lib_id "power:+3V3") (at 210.82 160.02 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "0e07e2a4-eac8-4275-979c-2a5076023a1e")
+		(property "Reference" "#PWR9040" (at 210.82 152.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "WIFI_3V3" (at 210.82 154.94 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "a316b9cb-b11c-4f68-9fee-8534440fe20d"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/48523a65-c4c3-4bc4-a5e8-5e863b6b8202" (reference "#PWR9040") (unit 1))))
+	)
 	(wire (pts (xy 210.82 173.99) (xy 210.82 180.34)) (stroke (width 0) (type default)) (uuid "584ec8a6-753d-4bec-99bd-dab31f1350c5"))
 	(label "WIFI_BT_ENABLE" (at 210.82 180.34 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "80ade1a1-7ae1-45dd-bd90-e36364109539"))
 	(symbol (lib_id "Device:R") (at 259.08 170.18 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "84495a66-a6f6-4a6c-9834-4b6449f0312a")
@@ -2788,7 +2974,12 @@
 		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/48523a65-c4c3-4bc4-a5e8-5e863b6b8202" (reference "R55") (unit 1))))
 	)
 	(wire (pts (xy 259.08 166.37) (xy 259.08 160.02)) (stroke (width 0) (type default)) (uuid "f713e763-db21-492d-918e-905acebc115a"))
-	(label "WIFI_3V3" (at 259.08 160.02 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "48c5e42a-951c-4619-9169-e3ec4ebe6bf2"))
+	(symbol (lib_id "power:+3V3") (at 259.08 160.02 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "ca881691-55e6-4138-ab75-32a4b4d5e877")
+		(property "Reference" "#PWR9041" (at 259.08 152.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "WIFI_3V3" (at 259.08 154.94 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "bb36a40b-3aff-4611-9de0-f0ac3be7dc4f"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/48523a65-c4c3-4bc4-a5e8-5e863b6b8202" (reference "#PWR9041") (unit 1))))
+	)
 	(wire (pts (xy 259.08 173.99) (xy 259.08 180.34)) (stroke (width 0) (type default)) (uuid "5172a5e1-46a4-4c73-ba14-c44e7d3af1aa"))
 	(label "WIFI_RF_ENABLE" (at 259.08 180.34 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "d71f9d38-2530-4eff-b727-b426ce96efc2"))
 	(symbol (lib_id "Device:R") (at 307.34 170.18 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "06f0e33e-b285-4c48-a211-e7e1eec9074e")
@@ -2803,7 +2994,12 @@
 		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/48523a65-c4c3-4bc4-a5e8-5e863b6b8202" (reference "R56") (unit 1))))
 	)
 	(wire (pts (xy 307.34 166.37) (xy 307.34 160.02)) (stroke (width 0) (type default)) (uuid "35cdc9fa-6e7b-46fd-ba67-67f6c84e7438"))
-	(label "WIFI_3V3" (at 307.34 160.02 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "87604eb0-cafb-4d07-9038-fd1c39563360"))
+	(symbol (lib_id "power:+3V3") (at 307.34 160.02 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "49f5ff0e-f115-4f54-b26a-eab7aca4a45d")
+		(property "Reference" "#PWR9042" (at 307.34 152.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "WIFI_3V3" (at 307.34 154.94 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "caa6c855-928d-4a65-8d82-7842eb8e9b8e"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/48523a65-c4c3-4bc4-a5e8-5e863b6b8202" (reference "#PWR9042") (unit 1))))
+	)
 	(wire (pts (xy 307.34 173.99) (xy 307.34 180.34)) (stroke (width 0) (type default)) (uuid "44dde348-e080-4719-974c-b2a4a34901df"))
 	(global_label "PCIE_CLKREQ_N" (shape passive) (at 307.34 180.34 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "3fde9a59-35ad-43c2-bc29-850fb35796ef"))
 	(symbol (lib_id "Device:R") (at 355.6 170.18 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "e3b8abdd-54bd-4022-9cba-d177dc25c0d4")
@@ -2818,7 +3014,12 @@
 		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/48523a65-c4c3-4bc4-a5e8-5e863b6b8202" (reference "R57") (unit 1))))
 	)
 	(wire (pts (xy 355.6 166.37) (xy 355.6 160.02)) (stroke (width 0) (type default)) (uuid "94d6638c-4346-45a2-ad86-0d3ba7fd9f74"))
-	(label "WIFI_3V3" (at 355.6 160.02 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "aa13b87c-3e6e-4b96-ab81-da64159d4250"))
+	(symbol (lib_id "power:+3V3") (at 355.6 160.02 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6d285fc5-fb26-4baf-8322-fb69b9d2ad7a")
+		(property "Reference" "#PWR9043" (at 355.6 152.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "WIFI_3V3" (at 355.6 154.94 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "d9e1841e-4f9b-4627-bdf8-a33fe9fdd656"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/48523a65-c4c3-4bc4-a5e8-5e863b6b8202" (reference "#PWR9043") (unit 1))))
+	)
 	(wire (pts (xy 355.6 173.99) (xy 355.6 180.34)) (stroke (width 0) (type default)) (uuid "d2a25f7a-76a5-4635-bc00-16fefe672043"))
 	(global_label "PCIE_WAKE_N" (shape passive) (at 355.6 180.34 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "bab5ff82-66ff-4212-9413-ed965c152257"))
 	(symbol (lib_id "Streamding_Power:SiT1630") (at 254 198.12 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "4d8a3ae0-ab8a-4894-a22c-d5331b8b9fec")
@@ -2836,7 +3037,12 @@
 		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/48523a65-c4c3-4bc4-a5e8-5e863b6b8202" (reference "X3") (unit 1))))
 	)
 	(wire (pts (xy 238.76 196.85) (xy 228.6 196.85)) (stroke (width 0) (type default)) (uuid "72df49a9-eb05-4738-aeea-8db992fae0db"))
-	(label "WIFI_3V3" (at 228.6 196.85 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "56f3f235-6816-41a9-b6fc-22658f26ca8b"))
+	(symbol (lib_id "power:+3V3") (at 228.6 196.85 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "2166108b-e617-4106-ad70-a8398196b2ac")
+		(property "Reference" "#PWR9044" (at 228.6 189.23 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "WIFI_3V3" (at 228.6 191.77 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "a8d69fb7-9577-43d5-a348-4cd14fb25bc5"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/48523a65-c4c3-4bc4-a5e8-5e863b6b8202" (reference "#PWR9044") (unit 1))))
+	)
 	(wire (pts (xy 238.76 199.39) (xy 228.6 199.39)) (stroke (width 0) (type default)) (uuid "18bf4d9b-b83c-4f22-8a1d-c7ca2257fabb"))
 	(wire (pts (xy 269.24 196.85) (xy 279.4 196.85)) (stroke (width 0) (type default)) (uuid "f1387016-2d19-4fc1-b19a-317212892fee"))
 	(label "WIFI_SUSCLK" (at 279.4 196.85 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "7dd73525-00cf-4375-aff8-dd7e7754de15"))
@@ -2852,7 +3058,12 @@
 	(text "Connect both antenna leads and fit a 2230 standoff at the card mounting notch." (exclude_from_sim no) (at 25.4 213.36 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3ae2604c-0f78-4f79-a859-a9c6a7393164"))
 	(text "Use PCIe for WLAN and USB 2.0 for Bluetooth. Fit an AX210NGW module." (exclude_from_sim no) (at 25.4 220.98 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ffcb3f61-042e-44e2-ad6f-62b241b3618c"))
 	(wire (pts (xy 256.54 93.98) (xy 264.16 93.98)) (stroke (width 0) (type default)) (uuid "494a337b-8b72-46a0-ac7f-b7a3de10b17a"))
-	(label "WIFI_3V3" (at 264.16 93.98 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "83e59284-45a3-41f1-8ff2-3ef164013a28"))
+	(symbol (lib_id "power:+3V3") (at 264.16 93.98 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "23d45f86-12ed-47dc-a48d-e69168b68c67")
+		(property "Reference" "#PWR9045" (at 264.16 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "WIFI_3V3" (at 264.16 88.9 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "46957cdf-df42-4e38-b0cf-77bafafd9766"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/48523a65-c4c3-4bc4-a5e8-5e863b6b8202" (reference "#PWR9045") (unit 1))))
+	)
 	(wire (pts (xy 236.22 93.98) (xy 228.6 93.98)) (stroke (width 0) (type default)) (uuid "b0d0057d-962d-4244-a657-9d04a2cb2287"))
 	(global_label "PCIE_PWR_EN" (shape passive) (at 228.6 93.98 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "69359cb2-df4e-4b7a-8035-d7bb7550f7a1"))
 	(wire (pts (xy 236.22 88.9) (xy 228.6 88.9)) (stroke (width 0) (type default)) (uuid "3e21eafa-475e-4c61-b721-1389d0e33a72"))
@@ -2899,5 +3110,8 @@
 		(pin "1" (uuid "bb9e14a6-0995-4bf1-9b0d-c60bcf13d38c"))
 		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/48523a65-c4c3-4bc4-a5e8-5e863b6b8202" (reference "#PWR3504") (unit 1))))
 	)
+	(text "Optional 1.8 V card interfaces are enabled on the m2_wifi_io sheet." (exclude_from_sim no) (at 22.86 228.6 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6ce4b480-8bd7-4aba-bdec-d39195ab17fa"))
+	(text "UIM contacts 66, 68 and 70 are left open for AX210." (exclude_from_sim no) (at 22.86 234.95 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "7d378666-ff76-46a9-a7bd-50307ee9ec77"))
+
 	(embedded_fonts no)
 )

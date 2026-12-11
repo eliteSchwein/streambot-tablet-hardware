@@ -1,0 +1,2047 @@
+(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba") (paper "A3")
+	(title_block (title "CM5 lighting and ambient light") (company "Streamding Board"))
+	(lib_symbols
+		(symbol "Streamding_Power:BH1750FVI-TR" (pin_names (offset 0.762)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+			(property "Reference" "U" (at 0 0 0) (effects (font (size 1.27 1.27))))
+			(property "Value" "BH1750FVI-TR" (at 0 0 0) (effects (font (size 1.27 1.27))))
+			(property "Footprint" "Streamding_Power:ROHM_WSOF6I_2.6x1.6mm_P0.5mm" (at 0 0 0) (effects (font (size 1.27 1.27))))
+			(property "Datasheet" "https://cdn.velleman.eu/downloads/29/infosheets/bh1750fvi-e_datasheet.pdf" (at 0 0 0) (effects (font (size 1.27 1.27))))
+			(symbol "BH1750FVI-TR_0_1" (rectangle (start -13.97 6.35) (end 13.97 -6.35) (stroke (width 0.254) (type default)) (fill (type background))))
+			(symbol "BH1750FVI-TR_1_1"
+				(pin power_in line (at -16.51 3.81 0) (length 2.54) (name "VCC" (effects (font (size 1.02 1.02)))) (number "1" (effects (font (size 1.02 1.02)))))
+				(pin input line (at -16.51 1.27 0) (length 2.54) (name "DVI" (effects (font (size 1.02 1.02)))) (number "5" (effects (font (size 1.02 1.02)))))
+				(pin input line (at -16.51 -1.27 0) (length 2.54) (name "ADDR" (effects (font (size 1.02 1.02)))) (number "2" (effects (font (size 1.02 1.02)))))
+				(pin power_in line (at -16.51 -3.81 0) (length 2.54) (name "GND" (effects (font (size 1.02 1.02)))) (number "3" (effects (font (size 1.02 1.02)))))
+				(pin input line (at 16.51 3.81 180) (length 2.54) (name "SCL" (effects (font (size 1.02 1.02)))) (number "6" (effects (font (size 1.02 1.02)))))
+				(pin bidirectional line (at 16.51 1.27 180) (length 2.54) (name "SDA" (effects (font (size 1.02 1.02)))) (number "4" (effects (font (size 1.02 1.02)))))
+			)
+		)
+		(symbol "power:+3V3"
+				(power global)
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "#PWR"
+					(at 0 -3.81 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "+3V3"
+					(at 0 3.556 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Power symbol creates a global label with name \"+3V3\""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "global power"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "+3V3_0_1"
+					(polyline
+						(pts
+							(xy -0.762 1.27) (xy 0 2.54)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 0 2.54) (xy 0.762 1.27)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 0 0) (xy 0 2.54)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "+3V3_1_1"
+					(pin power_in line
+						(at 0 0 90)
+						(length 0)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "power:GND"
+				(power global)
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "#PWR"
+					(at 0 -6.35 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "GND"
+					(at 0 -3.81 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "global power"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "GND_0_1"
+					(polyline
+						(pts
+							(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "GND_1_1"
+					(pin power_in line
+						(at 0 0 270)
+						(length 0)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "Device:R"
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "R"
+					(at 2.032 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "R"
+					(at 0 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at -1.778 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Resistor"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "R res resistor"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "R_*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "R_0_1"
+					(rectangle
+						(start -1.016 -2.54)
+						(end 1.016 2.54)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "R_1_1"
+					(pin passive line
+						(at 0 3.81 270)
+						(length 1.27)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 0 -3.81 90)
+						(length 1.27)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "Device:C"
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0.254)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "C"
+					(at 0.635 2.54 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left)
+					)
+				)
+				(property "Value" "C"
+					(at 0.635 -2.54 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left)
+					)
+				)
+				(property "Footprint" ""
+					(at 0.9652 -3.81 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Unpolarized capacitor"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "cap capacitor"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "C_*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "C_0_1"
+					(polyline
+						(pts
+							(xy -2.032 0.762) (xy 2.032 0.762)
+						)
+						(stroke
+							(width 0.508)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy -2.032 -0.762) (xy 2.032 -0.762)
+						)
+						(stroke
+							(width 0.508)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "C_1_1"
+					(pin passive line
+						(at 0 3.81 270)
+						(length 2.794)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 0 -3.81 90)
+						(length 2.794)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "Power_Supervisor:TPS3808DBV"
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "U"
+					(at 0 8.89 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left)
+					)
+				)
+				(property "Value" "TPS3808DBV"
+					(at 0 6.35 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left)
+					)
+				)
+				(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+					(at -2.54 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps3808.pdf"
+					(at -2.54 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Low-Quiescent-Current, Programmable-Delay Supervisory Circuit, SOT-23-6"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "supply voltage supervisor"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "SOT?23*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "TPS3808DBV_0_1"
+					(rectangle
+						(start -7.62 5.08)
+						(end 7.62 -5.08)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type background)
+						)
+					)
+				)
+				(symbol "TPS3808DBV_1_1"
+					(pin output line
+						(at 10.16 0 180)
+						(length 2.54)
+						(name "~{RESET}"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin power_in line
+						(at 0 -7.62 90)
+						(length 2.54)
+						(name "GND"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin input line
+						(at -10.16 0 0)
+						(length 2.54)
+						(name "~{MR}"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "3"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin input line
+						(at -10.16 -2.54 0)
+						(length 2.54)
+						(name "CT"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "4"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin input line
+						(at -10.16 2.54 0)
+						(length 2.54)
+						(name "SENSE"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "5"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin power_in line
+						(at 0 7.62 270)
+						(length 2.54)
+						(name "VDD"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "6"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "Jumper:SolderJumper_3_Bridged12"
+				(pin_names
+					(offset 0)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom no)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "JP"
+					(at -2.54 -2.54 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "SolderJumper_3_Bridged12"
+					(at 0 2.794 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 -15.24 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+					(at 0 -12.7 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "Solder Jumper SPDT"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "SolderJumper*Bridged12*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "SolderJumper_3_Bridged12_0_1"
+					(polyline
+						(pts
+							(xy -2.54 0) (xy -2.032 0)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy -1.016 1.016) (xy -1.016 -1.016)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(rectangle
+						(start -1.016 0.508)
+						(end -0.508 -0.508)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type outline)
+						)
+					)
+					(arc
+						(start -1.016 -1.016)
+						(mid -2.0276 0)
+						(end -1.016 1.016)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type outline)
+						)
+					)
+					(rectangle
+						(start -0.508 1.016)
+						(end 0.508 -1.016)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type outline)
+						)
+					)
+					(polyline
+						(pts
+							(xy 0 -1.27) (xy 0 -1.016)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(arc
+						(start 1.016 1.016)
+						(mid 2.0276 0)
+						(end 1.016 -1.016)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type outline)
+						)
+					)
+					(polyline
+						(pts
+							(xy 1.016 1.016) (xy 1.016 -1.016)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 2.54 0) (xy 2.032 0)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "SolderJumper_3_Bridged12_1_1"
+					(pin passive line
+						(at -5.08 0 0)
+						(length 2.54)
+						(name "A"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 0 -3.81 90)
+						(length 2.54)
+						(name "C"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 5.08 0 180)
+						(length 2.54)
+						(name "B"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "3"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "74xGxx:74AHCT1G125"
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "U"
+					(at -2.54 3.81 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "74AHCT1G125"
+					(at 0 -3.81 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Single Buffer Gate Tri-State, Low-Voltage CMOS"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "Single Gate Buff Tri-State LVC CMOS"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "SOT* SG-*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "74AHCT1G125_0_1"
+					(polyline
+						(pts
+							(xy -7.62 6.35) (xy -7.62 -6.35) (xy 5.08 0) (xy -7.62 6.35)
+						)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type background)
+						)
+					)
+				)
+				(symbol "74AHCT1G125_1_1"
+					(pin input inverted
+						(at 0 10.16 270)
+						(length 7.62)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin input line
+						(at -15.24 0 0)
+						(length 7.62)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin power_in line
+						(at -5.08 -10.16 90)
+						(length 5.08)
+						(name "GND"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "3"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin tri_state line
+						(at 12.7 0 180)
+						(length 7.62)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "4"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin power_in line
+						(at -5.08 10.16 270)
+						(length 5.08)
+						(name "VCC"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "5"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "power:+5V"
+				(power global)
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "#PWR"
+					(at 0 -3.81 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "+5V"
+					(at 0 3.556 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Power symbol creates a global label with name \"+5V\""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "global power"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "+5V_0_1"
+					(polyline
+						(pts
+							(xy -0.762 1.27) (xy 0 2.54)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 0 2.54) (xy 0.762 1.27)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 0 0) (xy 0 2.54)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "+5V_1_1"
+					(pin power_in line
+						(at 0 0 90)
+						(length 0)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "LED:WS2812B"
+				(pin_names
+					(offset 0.254)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "D"
+					(at 5.08 5.715 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify right bottom)
+					)
+				)
+				(property "Value" "WS2812B"
+					(at 1.27 -5.715 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left top)
+					)
+				)
+				(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+					(at 1.27 -7.62 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left top)
+					)
+				)
+				(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+					(at 2.54 -9.525 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left top)
+					)
+				)
+				(property "Description" "RGB LED with integrated controller"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "RGB LED NeoPixel addressable"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "LED*WS2812*PLCC*5.0x5.0mm*P3.2mm*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "WS2812B_0_0"
+					(text "RGB"
+						(at 2.286 -4.191 0)
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(symbol "WS2812B_0_1"
+					(polyline
+						(pts
+							(xy 1.27 -2.54) (xy 1.778 -2.54)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 1.27 -3.556) (xy 1.778 -3.556)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 2.286 -1.524) (xy 1.27 -2.54) (xy 1.27 -2.032)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 2.286 -2.54) (xy 1.27 -3.556) (xy 1.27 -3.048)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 3.683 -1.016) (xy 3.683 -3.556) (xy 3.683 -4.064)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 4.699 -1.524) (xy 2.667 -1.524) (xy 3.683 -3.556) (xy 4.699 -1.524)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 4.699 -3.556) (xy 2.667 -3.556)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(rectangle
+						(start 5.08 5.08)
+						(end -5.08 -5.08)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type background)
+						)
+					)
+				)
+				(symbol "WS2812B_1_1"
+					(pin power_in line
+						(at 0 7.62 270)
+						(length 2.54)
+						(name "VDD"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin output line
+						(at 7.62 0 180)
+						(length 2.54)
+						(name "DOUT"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin power_in line
+						(at 0 -7.62 90)
+						(length 2.54)
+						(name "VSS"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "3"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin input line
+						(at -7.62 0 0)
+						(length 2.54)
+						(name "DIN"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "4"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+	)
+	(text "CM5 lighting and ambient light" (exclude_from_sim no) (at 22.86 19.05 0) (effects (font (size 2.54 2.54) (bold yes)) (justify left)) (uuid "ac6bd350-d1d5-4896-b5e1-896cdd873ecb"))
+	(polyline (pts (xy 22.86 24.13) (xy 396.24 24.13)) (stroke (width 0.254) (type solid)) (fill (type none)) (uuid "2768de50-d97c-48c7-ad94-6859e62336d5"))
+	(text "BH1750FVI ambient-light sensor" (exclude_from_sim no) (at 22.86 35.56 0) (effects (font (size 1.52 1.52) (bold yes)) (justify left)) (uuid "2679ba3c-8484-4db6-99bb-48c86cfbe384"))
+	(text "Default 0x23  ·  software I²C on CM5 GPIO22 (SCL) and GPIO27 (SDA)" (exclude_from_sim no) (at 22.86 42.545 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "df418330-1050-4b2e-9297-051b39cded81"))
+	(symbol (lib_id "Streamding_Power:BH1750FVI-TR") (at 128.27 82.55 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "1b3a0464-cf40-4656-a44d-9ebf17857bc9")
+		(property "Reference" "U53" (at 128.27 64.77 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "BH1750FVI-TR" (at 128.27 67.31 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Streamding_Power:ROHM_WSOF6I_2.6x1.6mm_P0.5mm" (at 128.27 82.55 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "BH1750FVI-TR" (at 128.27 82.55 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part #" "C78960" (at 128.27 82.55 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "JLCPCB Library" "Extended" (at 128.27 82.55 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "1128bc04-752b-4544-911e-b34d752c4523"))
+		(pin "5" (uuid "40a79c57-f269-4f1c-b423-e80249e3407e"))
+		(pin "2" (uuid "ec358327-b5a2-404c-962e-3f2a0cd1e0c0"))
+		(pin "3" (uuid "4d05c63b-96f1-4716-b205-f4852e2319a3"))
+		(pin "6" (uuid "2fa11f6d-d479-4782-b002-09b6a82595c8"))
+		(pin "4" (uuid "bcfa2d97-82cb-490d-b722-ff9dc182f6fa"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "U53") (unit 1))))
+	)
+	(wire (pts (xy 111.76 78.74) (xy 101.6 78.74)) (stroke (width 0) (type default)) (uuid "3dc2ed4f-5d11-4a8e-a343-c49f641e5b30"))
+	(symbol (lib_id "power:+3V3") (at 101.6 78.74 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "f4b699ed-61e8-4a64-8218-7626b5353dc0")
+		(property "Reference" "#PWR9202" (at 101.6 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "CM5_3V3" (at 101.6 73.66 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "32e9c718-f01f-4ae7-96fd-afef9d852a79"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9202") (unit 1))))
+	)
+	(wire (pts (xy 111.76 81.28) (xy 101.6 81.28)) (stroke (width 0) (type default)) (uuid "4bbb463c-0558-4185-a790-6beabcaf052f"))
+	(label "BH1750_DVI" (at 101.6 81.28 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "9d307640-0743-4a2b-b580-1da393503b7d"))
+	(wire (pts (xy 111.76 83.82) (xy 101.6 83.82)) (stroke (width 0) (type default)) (uuid "c827f2a6-c395-474e-9808-db010fc05115"))
+	(label "BH1750_ADDR" (at 101.6 83.82 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "179e0335-22ab-4497-9162-37d88c111068"))
+	(wire (pts (xy 111.76 86.36) (xy 101.6 86.36)) (stroke (width 0) (type default)) (uuid "72650645-7c17-4b32-a98c-816405eef5bd"))
+	(symbol (lib_id "power:GND") (at 101.6 86.36 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "ee277096-d891-439f-8177-4d4ae35ff4bd")
+		(property "Reference" "#PWR9203" (at 101.6 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 101.6 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "e799ad96-4bb1-4ced-9ab8-a44bda09ec2a"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9203") (unit 1))))
+	)
+	(wire (pts (xy 144.78 78.74) (xy 154.94 78.74)) (stroke (width 0) (type default)) (uuid "881d3f5a-3e01-45a6-9990-69d991dc5856"))
+	(label "BH1750_SCL" (at 154.94 78.74 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "350fed12-69eb-420c-9237-5987e52729d0"))
+	(wire (pts (xy 144.78 81.28) (xy 154.94 81.28)) (stroke (width 0) (type default)) (uuid "947cd7d9-08d4-480e-bad4-3cf3ea049cb3"))
+	(label "BH1750_SDA" (at 154.94 81.28 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "f3489382-bc16-4255-965d-1f38739b813d"))
+	(symbol (lib_id "Device:R") (at 83.82 102.87 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "33089d4c-1a57-4247-8f15-7bf849b33e72")
+		(property "Reference" "R289" (at 88.9 101.6 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "100k" (at 88.9 104.14 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 83.82 102.87 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "0402WGF1003TCE" (at 83.82 102.87 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part #" "C25741" (at 83.82 102.87 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "JLCPCB Library" "Basic" (at 83.82 102.87 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "0e7bb917-ce3c-4a69-a374-528ed89e4f49"))
+		(pin "2" (uuid "3d95961c-078d-497b-8083-92bc075c5029"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "R289") (unit 1))))
+	)
+	(wire (pts (xy 83.82 99.06) (xy 83.82 93.98)) (stroke (width 0) (type default)) (uuid "10eccde2-67b6-44f1-adb5-3395cafc7ee0"))
+	(label "BH1750_ADDR" (at 83.82 93.98 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "d08fbed6-9c87-4bb7-be09-3504f2b8f80c"))
+	(wire (pts (xy 83.82 106.68) (xy 83.82 111.76)) (stroke (width 0) (type default)) (uuid "4f40eb2f-fc8b-4cb6-945c-39ddba8ae200"))
+	(symbol (lib_id "power:GND") (at 83.82 111.76 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "240dbce8-f732-443e-8a0a-8e239b4eb456")
+		(property "Reference" "#PWR9204" (at 83.82 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 83.82 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "cfe51a58-4b53-4784-9c81-41d392f4f5c3"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9204") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 45.72 83.82 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "dfc1891c-8e59-44b1-924b-6cee29682e2e")
+		(property "Reference" "C326" (at 50.8 82.55 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "100n" (at 50.8 85.09 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 45.72 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "CL05B104KB54PNC" (at 45.72 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part #" "C307331" (at 45.72 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "JLCPCB Library" "Basic" (at 45.72 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "86df395d-e969-4870-9bee-9deb0b87637a"))
+		(pin "2" (uuid "217e83c0-4eb9-4083-bc7d-837815306fd9"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "C326") (unit 1))))
+	)
+	(wire (pts (xy 45.72 80.01) (xy 45.72 74.93)) (stroke (width 0) (type default)) (uuid "e404cf39-72aa-42c8-ba0b-52459213ae38"))
+	(symbol (lib_id "power:+3V3") (at 45.72 74.93 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "53e4675e-ef9b-4c45-add1-76417dbde8a9")
+		(property "Reference" "#PWR9205" (at 45.72 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "CM5_3V3" (at 45.72 69.85 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "2d00a6d8-c995-4fea-94b4-173aaec6d17e"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9205") (unit 1))))
+	)
+	(wire (pts (xy 45.72 87.63) (xy 45.72 92.71)) (stroke (width 0) (type default)) (uuid "4bbc022f-5528-4dad-adf3-aba82ce7f4f6"))
+	(symbol (lib_id "power:GND") (at 45.72 92.71 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "c780c861-f3c4-48d1-91b0-710bb39cd2d2")
+		(property "Reference" "#PWR9206" (at 45.72 85.09 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 45.72 87.63 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "4f38b083-fadb-46ff-94af-6c1e512b60a8"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9206") (unit 1))))
+	)
+	(symbol (lib_id "Power_Supervisor:TPS3808DBV") (at 125.73 151.13 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "ecd5afaf-bfec-40d7-8ef3-bc12225d9057")
+		(property "Reference" "U54" (at 125.73 140.97 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "TPS3808G33DBVR" (at 125.73 143.51 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 125.73 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "TPS3808G33DBVR" (at 125.73 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part #" "C43698" (at 125.73 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "JLCPCB Library" "Extended" (at 125.73 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "5897eaa4-bf79-47df-8b59-b160991b5e3e"))
+		(pin "2" (uuid "f9cbd25b-6226-437c-baef-f8b4efb5d664"))
+		(pin "3" (uuid "09128e75-74e9-4106-a249-3feb6ee58fa6"))
+		(pin "4" (uuid "64af4583-c38b-4344-804d-295c6b67d090"))
+		(pin "5" (uuid "48577c27-7861-4960-befd-498006291177"))
+		(pin "6" (uuid "33b66a6b-7165-4631-9f8f-3f493b6339c1"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "U54") (unit 1))))
+	)
+	(wire (pts (xy 135.89 151.13) (xy 146.05 151.13)) (stroke (width 0) (type default)) (uuid "4716db51-d237-47a5-9664-7440b4d05455"))
+	(label "BH1750_DVI" (at 146.05 151.13 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "320866c5-deab-47a6-9cfa-a484cc84b006"))
+	(wire (pts (xy 125.73 158.75) (xy 125.73 166.37)) (stroke (width 0) (type default)) (uuid "910b0ab3-148c-4537-9e1c-105a0f92869a"))
+	(symbol (lib_id "power:GND") (at 125.73 166.37 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "8b817fb8-686e-48f7-a2bc-6a227eb09dc2")
+		(property "Reference" "#PWR9207" (at 125.73 158.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 125.73 161.29 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "ce3ba479-127b-4c9d-9c71-ae5382fed8bd"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9207") (unit 1))))
+	)
+	(wire (pts (xy 125.73 143.51) (xy 125.73 139.7)) (stroke (width 0) (type default)) (uuid "f5839417-5ae8-4ae8-8ecc-6b1de91ff3e8"))
+	(wire (pts (xy 125.73 139.7) (xy 148.59 139.7)) (stroke (width 0) (type default)) (uuid "15adfdf7-e2d2-49bf-aeff-62b93fdbfda5"))
+	(symbol (lib_id "power:+3V3") (at 148.59 139.7 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "7fc30a44-ec62-4df1-9a82-193ca17a229e")
+		(property "Reference" "#PWR9208" (at 148.59 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "CM5_3V3" (at 148.59 134.62 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "af9ad66b-2f5e-463e-99eb-fd80aaf30720"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9208") (unit 1))))
+	)
+	(wire (pts (xy 115.57 148.59) (xy 102.87 148.59)) (stroke (width 0) (type default)) (uuid "dacdd204-e8cb-4dbc-aad1-e4a45afeef8c"))
+	(symbol (lib_id "power:+3V3") (at 102.87 148.59 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "81c412d6-74db-4e83-8a9e-711fc727c7ac")
+		(property "Reference" "#PWR9209" (at 102.87 140.97 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "CM5_3V3" (at 102.87 143.51 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "ea50c582-6208-4149-8e7f-af69fd27d9f0"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9209") (unit 1))))
+	)
+	(wire (pts (xy 102.87 148.59) (xy 102.87 151.13)) (stroke (width 0) (type default)) (uuid "0d14b4d8-fa8e-4a5c-a34d-9180f3f2c37a"))
+	(wire (pts (xy 115.57 151.13) (xy 102.87 151.13)) (stroke (width 0) (type default)) (uuid "420d2450-3206-4f37-b1b1-882266f3c7de"))
+	(no_connect (at 115.57 153.67) (uuid "b5c03704-75bc-4645-aaf4-8f7841072b31"))
+	(symbol (lib_id "Device:R") (at 173.99 146.05 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "f0d09b6a-adfd-4911-95ca-2a2e1a66ff3f")
+		(property "Reference" "R290" (at 179.07 144.78 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "4.7k" (at 179.07 147.32 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 173.99 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "0402WGF4701TCE" (at 173.99 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part #" "C25900" (at 173.99 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "JLCPCB Library" "Basic" (at 173.99 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "791fe13f-0639-4bf5-b4fc-1f8edd07c552"))
+		(pin "2" (uuid "95b23bdb-bc41-434b-b13e-8006fd4b6ab6"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "R290") (unit 1))))
+	)
+	(wire (pts (xy 173.99 142.24) (xy 173.99 137.16)) (stroke (width 0) (type default)) (uuid "ef6bfbc2-d758-46bf-8ae9-bcebfb448848"))
+	(symbol (lib_id "power:+3V3") (at 173.99 137.16 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "37ff2c55-f107-4f71-bb2d-656f3c247aa5")
+		(property "Reference" "#PWR9210" (at 173.99 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "CM5_3V3" (at 173.99 132.08 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "698ffc9b-ecb0-4c12-9a17-621895ac9d01"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9210") (unit 1))))
+	)
+	(wire (pts (xy 173.99 149.86) (xy 173.99 154.94)) (stroke (width 0) (type default)) (uuid "e413034b-d446-4017-88ee-cf27670a71b4"))
+	(label "BH1750_DVI" (at 173.99 154.94 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "1a6f1829-58fd-4636-9be0-4ebcd1598602"))
+	(symbol (lib_id "Device:C") (at 45.72 151.13 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6ceda27b-f1da-44b1-95b5-f62cc8a48eed")
+		(property "Reference" "C327" (at 50.8 149.86 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "100n" (at 50.8 152.4 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 45.72 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "CL05B104KB54PNC" (at 45.72 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part #" "C307331" (at 45.72 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "JLCPCB Library" "Basic" (at 45.72 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "d0ebc977-53d3-42e9-96d6-5e288b1f679e"))
+		(pin "2" (uuid "81049a00-ea77-49ca-b573-e4eb21f2341f"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "C327") (unit 1))))
+	)
+	(wire (pts (xy 45.72 147.32) (xy 45.72 142.24)) (stroke (width 0) (type default)) (uuid "a05dc56e-08dd-4ed5-b823-596e0e39dd91"))
+	(symbol (lib_id "power:+3V3") (at 45.72 142.24 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "335ec864-fc54-4c7f-a86c-d48e6cc1eb92")
+		(property "Reference" "#PWR9211" (at 45.72 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "CM5_3V3" (at 45.72 137.16 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "76f25d4b-b63c-40f4-85a9-8d9e453625a4"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9211") (unit 1))))
+	)
+	(wire (pts (xy 45.72 154.94) (xy 45.72 160.02)) (stroke (width 0) (type default)) (uuid "03f30f4c-0b80-4e2d-ab93-d90a6b429f1a"))
+	(symbol (lib_id "power:GND") (at 45.72 160.02 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "078d7a47-657c-464f-b8bb-54c5db182006")
+		(property "Reference" "#PWR9212" (at 45.72 152.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 45.72 154.94 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "cefe37ec-716c-4b8b-8ceb-d92515b9d013"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9212") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 218.44 146.05 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "29e9c19b-4d14-4d26-8936-8e0876cee8fa")
+		(property "Reference" "C328" (at 223.52 144.78 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "100n" (at 223.52 147.32 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 218.44 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "CL05B104KB54PNC" (at 218.44 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part #" "C307331" (at 218.44 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "JLCPCB Library" "Basic" (at 218.44 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "4427d4b4-4912-45b8-a388-70c5f9a9cf10"))
+		(pin "2" (uuid "00069026-8c62-4b72-91cc-0b3987a7c72a"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "C328") (unit 1))))
+	)
+	(wire (pts (xy 218.44 142.24) (xy 218.44 137.16)) (stroke (width 0) (type default)) (uuid "fbc82728-c803-4ef2-aba9-f18cd23636f3"))
+	(label "BH1750_DVI" (at 218.44 137.16 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "c6428d92-282f-47ec-82f3-c6b542a71684"))
+	(wire (pts (xy 218.44 149.86) (xy 218.44 154.94)) (stroke (width 0) (type default)) (uuid "22fa6f58-8e02-40c6-8c1f-a6df1765a5b8"))
+	(symbol (lib_id "power:GND") (at 218.44 154.94 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "a794349c-fa3e-4659-9b14-9160c2a1717c")
+		(property "Reference" "#PWR9213" (at 218.44 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 218.44 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "84e155dd-7783-4a1c-8722-8dd29a550794"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9213") (unit 1))))
+	)
+	(text "U54 holds DVI low for about 20 ms after the supply qualifies." (exclude_from_sim no) (at 22.86 177.8 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "7afb0908-f7eb-4646-be58-08733ff75bca"))
+	(text "Keep the sensor’s optical window clear of the indicator LEDs." (exclude_from_sim no) (at 22.86 184.15 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "411f899a-6517-4820-866a-c0c61b9ed6f4"))
+	(symbol (lib_id "Jumper:SolderJumper_3_Bridged12") (at 266.7 72.39 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "80f1e966-90b9-447d-857d-6ff4ce9799a5")
+		(property "Reference" "JP5" (at 266.7 64.77 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "GPIO22 select" (at 266.7 67.31 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm" (at 266.7 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "6f5e741a-5e3b-4c94-85a5-a9ce4bff4aaf"))
+		(pin "2" (uuid "9eeb68e5-1efe-4c04-875a-6d3fde3f723d"))
+		(pin "3" (uuid "9ac62b80-29eb-49bf-9099-df4c210b097a"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "JP5") (unit 1))))
+	)
+	(wire (pts (xy 261.62 72.39) (xy 254 72.39)) (stroke (width 0) (type default)) (uuid "a823348c-cae6-4729-b4bc-d6c3cc2ddb03"))
+	(label "BH1750_SCL" (at 254 72.39 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "dea61072-b687-47ec-85cc-886fd8b6ee9e"))
+	(wire (pts (xy 266.7 76.2) (xy 266.7 83.82)) (stroke (width 0) (type default)) (uuid "36a7f1c2-afcd-4e18-90e4-88d8d514c94a"))
+	(global_label "CM5_GPIO22" (shape passive) (at 266.7 83.82 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "56f5646a-8d45-47c1-8a3c-7445e49c3a54"))
+	(wire (pts (xy 271.78 72.39) (xy 279.4 72.39)) (stroke (width 0) (type default)) (uuid "26dceeed-c6e0-40f5-adfd-6fcb76a6c9c0"))
+	(global_label "CM5_M2_SDIO_CLK" (shape passive) (at 279.4 72.39 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "19fbd550-fb9e-40df-82e0-c47fbb70fd58"))
+	(symbol (lib_id "Device:R") (at 340.36 72.39 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "22af243a-fdec-4179-83df-3f2968ca10b5")
+		(property "Reference" "R291" (at 345.44 71.12 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "4.7k" (at 345.44 73.66 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 340.36 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "0402WGF4701TCE" (at 340.36 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part #" "C25900" (at 340.36 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "JLCPCB Library" "Basic" (at 340.36 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "fe81ec16-34cb-466c-b2fd-1ec7a3c486b1"))
+		(pin "2" (uuid "225a58e7-1879-405e-b2b9-5275308add96"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "R291") (unit 1))))
+	)
+	(wire (pts (xy 340.36 68.58) (xy 340.36 63.5)) (stroke (width 0) (type default)) (uuid "3d4e66d8-53d3-48db-bf30-3dfcfc3021f4"))
+	(symbol (lib_id "power:+3V3") (at 340.36 63.5 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "81cf925f-d2b6-4660-b861-f6895d693bba")
+		(property "Reference" "#PWR9214" (at 340.36 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "CM5_3V3" (at 340.36 58.42 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "4e8be364-7b30-4710-9769-03f4f6c36345"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9214") (unit 1))))
+	)
+	(wire (pts (xy 340.36 76.2) (xy 340.36 81.28)) (stroke (width 0) (type default)) (uuid "dd0d9ec6-493f-4e3a-83cf-66d854805450"))
+	(label "BH1750_SCL" (at 340.36 81.28 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "3cd49dfa-f60c-4fbc-960f-32fb9c61d9cc"))
+	(symbol (lib_id "Jumper:SolderJumper_3_Bridged12") (at 266.7 114.3 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "9eb4b5f1-eaba-41ac-b20c-f7e24a3399c8")
+		(property "Reference" "JP6" (at 266.7 106.68 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "GPIO27 select" (at 266.7 109.22 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm" (at 266.7 114.3 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "9604026c-5c07-4e6d-abdc-2c617585fd3c"))
+		(pin "2" (uuid "197c4a18-e109-4c97-b230-7b9660c16e88"))
+		(pin "3" (uuid "03e55529-cdff-4ba4-b56e-30a261197469"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "JP6") (unit 1))))
+	)
+	(wire (pts (xy 261.62 114.3) (xy 254 114.3)) (stroke (width 0) (type default)) (uuid "824bb008-900a-4dfb-b3ff-5ea7d203b98f"))
+	(label "BH1750_SDA" (at 254 114.3 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "e17074f3-2e3f-4d6c-b761-1764065b457d"))
+	(wire (pts (xy 266.7 118.11) (xy 266.7 125.73)) (stroke (width 0) (type default)) (uuid "792ae768-a187-4751-94e3-27176e7b13b3"))
+	(global_label "CM5_GPIO27" (shape passive) (at 266.7 125.73 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "d84679f7-baf8-4811-bf8b-24faf8f326ec"))
+	(wire (pts (xy 271.78 114.3) (xy 279.4 114.3)) (stroke (width 0) (type default)) (uuid "44a615ad-1a38-4919-8c76-aad81223d5c9"))
+	(global_label "CM5_M2_SDIO_D3" (shape passive) (at 279.4 114.3 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "59554ac5-f820-42cd-9dcd-0091348e46ee"))
+	(symbol (lib_id "Device:R") (at 340.36 114.3 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "94669c16-0c32-40ae-9e4f-2979c65b9caa")
+		(property "Reference" "R292" (at 345.44 113.03 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "4.7k" (at 345.44 115.57 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 340.36 114.3 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "0402WGF4701TCE" (at 340.36 114.3 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part #" "C25900" (at 340.36 114.3 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "JLCPCB Library" "Basic" (at 340.36 114.3 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "007ec73e-a124-48bd-aef4-b02ab79ba796"))
+		(pin "2" (uuid "6893d111-b17c-4532-9e66-d21e4c826792"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "R292") (unit 1))))
+	)
+	(wire (pts (xy 340.36 110.49) (xy 340.36 105.41)) (stroke (width 0) (type default)) (uuid "68e8cae6-ade4-4179-8167-244b8d65d6f1"))
+	(symbol (lib_id "power:+3V3") (at 340.36 105.41 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "7e708241-07be-4ce5-9efe-e7ce1952ff96")
+		(property "Reference" "#PWR9215" (at 340.36 97.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "CM5_3V3" (at 340.36 100.33 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "adc97aab-373e-4489-a06a-7a5e9213f5c3"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9215") (unit 1))))
+	)
+	(wire (pts (xy 340.36 118.11) (xy 340.36 123.19)) (stroke (width 0) (type default)) (uuid "d5987e6b-cc01-4c52-8fa1-cfa682849092"))
+	(label "BH1750_SDA" (at 340.36 123.19 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "67d20f51-01cd-4264-892c-2830cc3fa1a3"))
+	(text "JP5 and JP6  ·  1–2 sensor (default)  /  2–3 M.2 SDIO" (exclude_from_sim no) (at 237.49 139.7 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "855770b7-8efe-45c4-9ecd-e5d8e3bb249c"))
+	(text "Cut both 1–2 bridges before soldering 2–3." (exclude_from_sim no) (at 237.49 146.05 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4b14f5d6-c99b-4a43-859f-7f425b2db514"))
+	(text "CM5 GPIO17 NeoPixel" (exclude_from_sim no) (at 22.86 202.565 0) (effects (font (size 1.52 1.52) (bold yes)) (justify left)) (uuid "665430fd-d572-414b-8055-bf6caa3c6904"))
+	(symbol (lib_id "74xGxx:74AHCT1G125") (at 129.54 233.68 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "88284601-0a9a-4d2e-947b-7324fa9d2114")
+		(property "Reference" "U55" (at 129.54 220.98 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "SN74AHCT1G125DBVR" (at 129.54 223.52 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 129.54 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "SN74AHCT1G125DBVR" (at 129.54 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part #" "C7484" (at 129.54 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "JLCPCB Library" "Extended" (at 129.54 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "1a8969b3-b156-4536-b932-9802a4f82e27"))
+		(pin "2" (uuid "306fc38e-e363-48c8-b91e-2cfe713fe80f"))
+		(pin "3" (uuid "c8a359e4-4509-4c71-be1c-61c1d691e59b"))
+		(pin "4" (uuid "2608d5b9-0040-4cc6-a89e-7d54ffcf6841"))
+		(pin "5" (uuid "6950f957-42c3-474a-8db1-8c0a19c37b77"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "U55") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 129.54 223.52 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "abe76507-3c5a-4c75-8d7d-276cd680e122")
+		(property "Reference" "#PWR9216" (at 129.54 215.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 129.54 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "f0965cbc-d3b1-4750-9484-607c81d30e97"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9216") (unit 1))))
+	)
+	(wire (pts (xy 124.46 223.52) (xy 124.46 219.71)) (stroke (width 0) (type default)) (uuid "5fb09ecc-aca8-43d9-8a99-6a6af5ac4135"))
+	(wire (pts (xy 124.46 219.71) (xy 107.95 219.71)) (stroke (width 0) (type default)) (uuid "79831358-995b-477f-8a91-3415efad3495"))
+	(symbol (lib_id "power:+5V") (at 107.95 219.71 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "d0628dc7-6e31-4218-a238-c35a2e1b2600")
+		(property "Reference" "#PWR9217" (at 107.95 212.09 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "SOM_5V" (at 107.95 214.63 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "19eeb56e-f85c-49b3-b25b-a4716b2a359b"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9217") (unit 1))))
+	)
+	(wire (pts (xy 124.46 243.84) (xy 124.46 250.19)) (stroke (width 0) (type default)) (uuid "3b2b99f4-47e8-44c2-8876-ed0901e9f122"))
+	(symbol (lib_id "power:GND") (at 124.46 250.19 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "a8feb595-2056-4b22-b420-739d2cfa0e73")
+		(property "Reference" "#PWR9218" (at 124.46 242.57 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 124.46 245.11 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "6242bec1-10d6-46e8-a487-05be9179f088"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9218") (unit 1))))
+	)
+	(wire (pts (xy 96.52 233.68) (xy 81.28 233.68)) (stroke (width 0) (type default)) (uuid "efdfc87b-b9ec-47a2-8cc9-1f8d8461c978"))
+	(global_label "CM5_NEOPIXEL" (shape passive) (at 81.28 233.68 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "d2dbee06-42c4-492a-9f32-3207b4a57486"))
+	(wire (pts (xy 96.52 233.68) (xy 114.3 233.68)) (stroke (width 0) (type default)) (uuid "35dbc020-57e4-401e-809b-8fe8ed46683e"))
+	(junction (at 96.52 233.68) (diameter 0) (color 0 0 0 0) (uuid "c1d550c5-42d7-4ac5-b677-9da5b7edd076"))
+	(symbol (lib_id "Device:R") (at 96.52 246.38 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "9e99c31a-5c28-4864-b209-dd46061ae9a0")
+		(property "Reference" "R293" (at 101.6 245.11 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "100k" (at 101.6 247.65 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 96.52 246.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "0402WGF1003TCE" (at 96.52 246.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part #" "C25741" (at 96.52 246.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "JLCPCB Library" "Basic" (at 96.52 246.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "6000b535-5b4b-4251-b60f-f6f07dd3ba17"))
+		(pin "2" (uuid "d54fa23a-f84f-4321-9f88-d10c125d5c6e"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "R293") (unit 1))))
+	)
+	(wire (pts (xy 96.52 233.68) (xy 96.52 242.57)) (stroke (width 0) (type default)) (uuid "6a0758a5-f237-4e0b-a517-f57148002f16"))
+
+	(wire (pts (xy 96.52 250.19) (xy 96.52 255.27)) (stroke (width 0) (type default)) (uuid "bb1f21db-339c-4f08-8e50-647e02b62524"))
+	(symbol (lib_id "power:GND") (at 96.52 255.27 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "5259ad2b-db53-4e83-9ecb-d863d9a98d30")
+		(property "Reference" "#PWR9219" (at 96.52 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 96.52 250.19 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "3a4cce8d-a7d0-4fa1-95ea-8182ed9b9147"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9219") (unit 1))))
+	)
+	(symbol (lib_id "Device:R") (at 162.56 233.68 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "fa6adebb-3437-4ddf-a25a-f0497dbc3c33")
+		(property "Reference" "R294" (at 162.56 229.235 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "330" (at 162.56 238.125 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 162.56 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "0402WGF3300TCE" (at 162.56 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part #" "C25104" (at 162.56 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "JLCPCB Library" "Basic" (at 162.56 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "d63c90e1-8e39-46f6-ab16-614282b0810a"))
+		(pin "2" (uuid "159ece11-de0e-4594-a49c-67541bdfcb5f"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "R294") (unit 1))))
+	)
+	(wire (pts (xy 142.24 233.68) (xy 158.75 233.68)) (stroke (width 0) (type default)) (uuid "80abebd4-9761-445f-b194-4b4b1216f10c"))
+	(symbol (lib_id "LED:WS2812B") (at 190.5 233.68 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "ce17b443-8624-4bee-915c-96539a16336c")
+		(property "Reference" "D54" (at 190.5 222.25 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "WS2812B-B/W" (at 190.5 224.79 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm" (at 190.5 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "WS2812B-B/W" (at 190.5 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part #" "C114586" (at 190.5 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "JLCPCB Library" "Extended" (at 190.5 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "e807cfcd-3f96-43d2-a040-ac96b3986f52"))
+		(pin "2" (uuid "7339dc18-5239-402a-b03f-994dc2140c79"))
+		(pin "3" (uuid "0030ad98-9274-4d77-a81e-d9d9c7bd154e"))
+		(pin "4" (uuid "12e06055-d47e-4231-8f7f-83a82b586e3d"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "D54") (unit 1))))
+	)
+	(wire (pts (xy 166.37 233.68) (xy 182.88 233.68)) (stroke (width 0) (type default)) (uuid "94fcc58b-7a2c-43c6-b21c-dbb10a599d3f"))
+	(wire (pts (xy 190.5 226.06) (xy 190.5 218.44)) (stroke (width 0) (type default)) (uuid "dc812413-545d-4ddb-b483-9507ad92ef6c"))
+	(wire (pts (xy 190.5 218.44) (xy 208.28 218.44)) (stroke (width 0) (type default)) (uuid "85405c71-a4e8-4f4a-812a-65729a5cae73"))
+	(symbol (lib_id "power:+5V") (at 208.28 218.44 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "21ff46b6-39b5-4251-9565-40dcd16a5e0d")
+		(property "Reference" "#PWR9220" (at 208.28 210.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "SOM_5V" (at 208.28 213.36 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "f5d85086-e33f-4782-aca7-100e49419085"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9220") (unit 1))))
+	)
+	(wire (pts (xy 190.5 241.3) (xy 190.5 247.65)) (stroke (width 0) (type default)) (uuid "29ab7c1a-a7c7-4f7f-83c2-8e7a5bb55f1d"))
+	(symbol (lib_id "power:GND") (at 190.5 247.65 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "cba9b258-fa98-4cde-99d5-c3dce05221fb")
+		(property "Reference" "#PWR9221" (at 190.5 240.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 190.5 242.57 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "a4c0e5ba-6465-46ff-bdc0-7394e2ea35ab"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9221") (unit 1))))
+	)
+	(no_connect (at 198.12 233.68) (uuid "4614b642-58da-4655-b66e-2ffa06ebff72"))
+	(symbol (lib_id "Device:C") (at 52.07 233.68 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "94d21d6e-b5a7-4630-9f1b-128f667e2249")
+		(property "Reference" "C329" (at 57.15 232.41 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "100n" (at 57.15 234.95 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 52.07 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "CL05B104KB54PNC" (at 52.07 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part #" "C307331" (at 52.07 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "JLCPCB Library" "Basic" (at 52.07 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "fab1a527-6cec-49ed-bfe2-4cead9caa1ab"))
+		(pin "2" (uuid "b4a65aed-bd5e-4d77-893f-71da16ae8e2b"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "C329") (unit 1))))
+	)
+	(wire (pts (xy 52.07 229.87) (xy 52.07 224.79)) (stroke (width 0) (type default)) (uuid "c8d80dc7-084b-4f24-852e-b25e918c7c71"))
+	(symbol (lib_id "power:+5V") (at 52.07 224.79 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "3546105c-e601-440e-87eb-f73f0558ac74")
+		(property "Reference" "#PWR9222" (at 52.07 217.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "SOM_5V" (at 52.07 219.71 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "d4a8c795-c591-4a3d-b622-0b6a6ccea63c"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9222") (unit 1))))
+	)
+	(wire (pts (xy 52.07 237.49) (xy 52.07 242.57)) (stroke (width 0) (type default)) (uuid "add875e1-a6c7-417b-a34f-15c27b64eb34"))
+	(symbol (lib_id "power:GND") (at 52.07 242.57 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "2fae3c59-2ccd-4efc-904a-f77d1d239a7d")
+		(property "Reference" "#PWR9223" (at 52.07 234.95 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 52.07 237.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "bf51d6ff-0e06-4487-94d6-cb52fe03b6e5"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9223") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 234.95 233.68 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "d5c7a076-7fdd-4061-b1f4-0e3b6764bcf8")
+		(property "Reference" "C330" (at 240.03 232.41 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "100n" (at 240.03 234.95 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 234.95 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "CL05B104KB54PNC" (at 234.95 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part #" "C307331" (at 234.95 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "JLCPCB Library" "Basic" (at 234.95 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "7c2359f9-ad29-4d9b-87cc-24c55e55dd77"))
+		(pin "2" (uuid "24f0264f-a199-426d-a7d8-40d15695a798"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "C330") (unit 1))))
+	)
+	(wire (pts (xy 234.95 229.87) (xy 234.95 224.79)) (stroke (width 0) (type default)) (uuid "a45907e2-8967-4b00-a2c7-0a05acc073ca"))
+	(symbol (lib_id "power:+5V") (at 234.95 224.79 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "3f4f8fd8-7759-4a43-ae3c-1aac65617d8f")
+		(property "Reference" "#PWR9224" (at 234.95 217.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "SOM_5V" (at 234.95 219.71 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "d2b9051b-3547-45d2-b279-1f003171bd9d"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9224") (unit 1))))
+	)
+	(wire (pts (xy 234.95 237.49) (xy 234.95 242.57)) (stroke (width 0) (type default)) (uuid "3e6ef06f-2b98-4aea-91d4-592053961c68"))
+	(symbol (lib_id "power:GND") (at 234.95 242.57 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "1da63ff7-6553-4cb4-bd71-ccf1cf35e804")
+		(property "Reference" "#PWR9225" (at 234.95 234.95 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 234.95 237.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "9079f2b4-83f5-4155-b393-be5a52290465"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba" (reference "#PWR9225") (unit 1))))
+	)
+	(embedded_fonts no)
+)
