@@ -1935,6 +1935,424 @@
 			)
 			(embedded_fonts no)
 		)
+
+		(symbol "power:VDD"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VDD"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "VDD_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "VDD_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "power:+3V3"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "+3V3_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "+3V3_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "power:VBUS"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "VBUS_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "VBUS_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	)
 	(text "Samsung INR21700-50E · 8.4 V max charge voltage" (exclude_from_sim no) (at 22.86 26.67 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "59528f0a-1a64-4f18-9a19-170ec91c21e9"))
 	(symbol (lib_id "Connector_Generic:Conn_01x03") (at 35.56 67.31 0) (mirror y) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "4cac45a7-09db-4909-a285-3dc29b77bbf5")
@@ -1951,10 +2369,10 @@
 	)
 	(symbol (lib_id "Device:Fuse") (at 72.39 64.77 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6dfd72df-e7fb-4ac1-adc7-61e79d0d3536")
 		(property "Reference" "F1" (at 72.39 60.96 90) (effects (font (size 1.27 1.27))))
-		(property "Value" "5 A" (at 72.39 68.58 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "10 A" (at 72.39 68.58 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453" (at 72.39 64.77 90) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC Part #" "C48467" (at 72.39 64.77 90) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "MPN" "0451005.MRL" (at 72.39 64.77 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part #" "C44479" (at 72.39 64.77 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "0451010.MRL" (at 72.39 64.77 90) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "JLCPCB Library" "Extended" (at 72.39 64.77 90) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "259934d1-b2b4-4d65-98b7-067fe59c9f61"))
 		(pin "2" (uuid "469a0c3f-b107-4cb1-a5d0-8d5999ded9e7"))
@@ -2110,7 +2528,7 @@
 		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/70179888-c451-4bad-a35b-1ba68ae72cf0" (reference "#PWR0801") (unit 1))))
 	)
 	(text "R21 Kelvin connections to the gauge" (exclude_from_sim no) (at 113.03 95.25 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0bc519eb-0940-4ace-aae7-bb2802dcdf19"))
-	(text "Fuse the raw harness near the cells, upstream of J9 and F1." (exclude_from_sim no) (at 22.86 106.68 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "071cb047-bcb2-4989-a50a-ed533ec85203"))
+	(text "Use 16 AWG for pack power. Fuse the harness near the cells, upstream of J9 and F1." (exclude_from_sim no) (at 22.86 106.68 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "071cb047-bcb2-4989-a50a-ed533ec85203"))
 	(text "Cell sensing and coulomb counter" (exclude_from_sim no) (at 22.86 115.57 0) (effects (font (size 1.52 1.52) (bold yes)) (justify left)) (uuid "30466507-82f0-4b7e-a15c-0421b7bdd703"))
 	(symbol (lib_id "Streamding_Power:BQ28Z610") (at 153.67 156.21 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "45a93e72-430f-435b-9064-3b82b6943924")
 		(property "Reference" "U6" (at 153.67 139.7 0) (effects (font (size 1.27 1.27))))
@@ -2326,8 +2744,18 @@
 	(label "CELL_CHG" (at 176.53 147.32 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "c0927c1c-93dd-43d1-b4f2-2e51ddce0a35"))
 	(label "CELL_DSG" (at 176.53 149.86 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "ed36b8d4-3701-4f8f-ada1-fdb0281fb467"))
 	(label "CELL_PACK_SENSE" (at 171.45 152.4 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "f9d14bf0-ecb0-4590-8101-bb732a271a63"))
-	(global_label "PACK_PROTECTED" (shape passive) (at 199.39 152.4 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "6ed1d62a-3cc8-4aa1-81ac-88ae226315ad"))
-	(global_label "+3V3" (shape passive) (at 247.65 129.54 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "989c266b-efae-495a-ad5e-f905fc6f2760"))
+	(symbol (lib_id "power:VDD") (at 199.39 152.4 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6ed1d62a-3cc8-4aa1-81ac-88ae226315ad")
+		(property "Reference" "#PWR8016" (at 199.39 152.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PACK_PROTECTED" (at 199.39 147.32 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "69936b55-9935-4a64-ba17-a7decf1b5cce"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/70179888-c451-4bad-a35b-1ba68ae72cf0" (reference "#PWR8016") (unit 1))))
+	)
+	(symbol (lib_id "power:+3V3") (at 247.65 129.54 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "989c266b-efae-495a-ad5e-f905fc6f2760")
+		(property "Reference" "#PWR8017" (at 247.65 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "+3V3" (at 247.65 124.46 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "1390cfcd-6215-473d-bd4f-65075332c769"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/70179888-c451-4bad-a35b-1ba68ae72cf0" (reference "#PWR8017") (unit 1))))
+	)
 	(hierarchical_label "GPIO3" (shape bidirectional) (at 283.21 154.94 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "deae9e5b-be05-4d77-8809-5ab2f3f56555"))
 	(hierarchical_label "GPIO2" (shape bidirectional) (at 283.21 157.48 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "3e861a7d-29c3-4f83-9a33-ba07a063aa6f"))
 	(text "I²C1 to RP2350A" (exclude_from_sim no) (at 242.57 148.59 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6a64e952-2170-4181-828b-6716493aaba2"))
@@ -2409,7 +2837,12 @@
 		(pin "1" (uuid "2102babb-48f2-4fb0-b0e9-8a6f94c75d02"))
 		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/70179888-c451-4bad-a35b-1ba68ae72cf0" (reference "#FLG0106") (unit 1))))
 	)
-	(global_label "CHARGER_SYS" (shape passive) (at 24.13 223.52 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "01c8ddce-ffd5-4005-8856-1e56980d8dd8"))
+	(symbol (lib_id "power:VDD") (at 24.13 223.52 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "01c8ddce-ffd5-4005-8856-1e56980d8dd8")
+		(property "Reference" "#PWR8018" (at 24.13 223.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "CHARGER_SYS" (at 24.13 218.44 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "23a034be-5351-445a-b2c1-42b05daca687"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/70179888-c451-4bad-a35b-1ba68ae72cf0" (reference "#PWR8018") (unit 1))))
+	)
 	(label "BUCK_SW" (at 91.44 223.52 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "c03931b6-1fc5-47c6-8513-3a1eaf8fff3f"))
 	(label "BUCK_BST" (at 95.25 243.84 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "7f8cb78d-f5bd-43f6-921f-701c5500e847"))
 	(symbol (lib_id "power:GND") (at 38.1 252.73 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "e17f91aa-3abb-4e1a-bfac-de871538380d")
@@ -2587,11 +3020,21 @@
 	(junction (at 128.27 223.52) (diameter 0) (color 0 0 0 0) (uuid "b5837b1c-657f-4066-9c87-700d7a44156c"))
 	(junction (at 134.62 223.52) (diameter 0) (color 0 0 0 0) (uuid "57aebe6a-f8cd-42e6-8b93-f3bdc7bc671b"))
 	(junction (at 156.21 223.52) (diameter 0) (color 0 0 0 0) (uuid "bcb60e90-cbb9-4415-9fa0-d837239b61da"))
-	(global_label "PACK_PROTECTED" (shape passive) (at 271.78 64.77 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "5a4dd125-3e9d-496f-ade2-c342db9dc7be"))
+	(symbol (lib_id "power:VDD") (at 271.78 64.77 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "5a4dd125-3e9d-496f-ade2-c342db9dc7be")
+		(property "Reference" "#PWR8019" (at 271.78 64.77 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PACK_PROTECTED" (at 271.78 59.69 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "e679617b-55e4-4eb1-a366-013d0c23ffcd"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/70179888-c451-4bad-a35b-1ba68ae72cf0" (reference "#PWR8019") (unit 1))))
+	)
 	(wire (pts (xy 166.37 223.52) (xy 181.61 223.52)) (stroke (width 0) (type default)) (uuid "bf6715af-e68c-4a10-b498-f313833bc650"))
-	(global_label "VBUS" (shape passive) (at 181.61 223.52 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "b536af5c-c7f3-4d99-a9ed-ad826e6ab427"))
-	(text "CHARGER_SYS comes from the BQ25798. The CM5 keeps its dedicated 5 V input." (exclude_from_sim no) (at 205.74 223.52 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "16107cf3-7ff5-4b22-ba82-a1332235d8cc"))
-	(text "VBUS on the Streamding board is the regulated 5 V rail." (exclude_from_sim no) (at 205.74 228.6 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2c5b0e07-8ce5-4fc1-96da-7f3e9d3f3845"))
+	(symbol (lib_id "power:VBUS") (at 181.61 223.52 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "b536af5c-c7f3-4d99-a9ed-ad826e6ab427")
+		(property "Reference" "#PWR8020" (at 181.61 223.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "VBUS" (at 181.61 218.44 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "1c939c44-7221-4986-8272-f2e102a87884"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/70179888-c451-4bad-a35b-1ba68ae72cf0" (reference "#PWR8020") (unit 1))))
+	)
+	(text "CHARGER_SYS supplies standby power and the two system bucks." (exclude_from_sim no) (at 205.74 223.52 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "16107cf3-7ff5-4b22-ba82-a1332235d8cc"))
+	(text "VBUS is the always-on 5 V rail for the RP2350 and charger controls." (exclude_from_sim no) (at 205.74 228.6 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2c5b0e07-8ce5-4fc1-96da-7f3e9d3f3845"))
 	(text "Battery protection" (exclude_from_sim no) (at 22.86 19.05 0) (effects (font (size 2.54 2.54) (bold yes)) (justify left)) (uuid "fcbf4b7f-dc2f-421d-86fa-46d8ba9d01fa"))
 	(polyline (pts (xy 22.86 24.13) (xy 396.24 24.13)) (stroke (width 0.254) (type solid)) (fill (type none)) (uuid "9be7acca-2856-4a7f-b7a8-a916e610638c"))
 	(embedded_fonts no)

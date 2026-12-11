@@ -981,6 +981,10 @@
     [
       "283c036d-7f86-46a1-abd7-394e01424b9f",
       "usb_hub_internal"
+    ],
+    [
+      "e770f2af-7eaf-4937-9023-72b6a075d822",
+      "power_rails"
     ]
   ],
   "text_variables": {},

@@ -1119,6 +1119,563 @@
 		)
 		(embedded_fonts no)
 	)
+
+		(symbol "power:+1V2"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+1V2"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V2\""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "+1V2_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "+1V2_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "power:+5V"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "+5V_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "+5V_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "power:+3V3"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "+3V3_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "+3V3_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "power:+1V8"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+1V8"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V8\""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "+1V8_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "+1V8_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	)
 	(symbol (lib_id "Regulator_Switching:AP63200WU") (at 69.85 66.04 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "26b29ff6-1bea-445c-aaa3-d2330ba00451")
 		(property "Reference" "U29" (at 69.85 54.61 0) (effects (font (size 1.27 1.27))))
@@ -1149,7 +1706,12 @@
 	(wire (pts (xy 132.08 57.15) (xy 120.65 57.15)) (stroke (width 0) (type default)) (uuid "81623b83-1cfa-4138-ae41-b619b217870e"))
 	(label "ALT_SW" (at 120.65 57.15 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "66c3fd30-b355-4c27-be6d-90229b800ac5"))
 	(wire (pts (xy 139.7 57.15) (xy 149.86 57.15)) (stroke (width 0) (type default)) (uuid "12dc88e7-dfba-4eb8-8bbf-04d77b41e902"))
-	(global_label "ALT_1V2" (shape passive) (at 149.86 57.15 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "3e96df33-962e-4093-8591-94c32ecbfbc0"))
+	(symbol (lib_id "power:+1V2") (at 149.86 57.15 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "3e96df33-962e-4093-8591-94c32ecbfbc0")
+		(property "Reference" "#PWR8045" (at 149.86 57.15 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "ALT_1V2" (at 149.86 52.07 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "da1d0e86-efa4-4886-ad54-0b706ca19103"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "#PWR8045") (unit 1))))
+	)
 	(symbol (lib_id "Device:C") (at 135.89 69.85 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "7d847a68-40e1-42e8-8e55-4c545e8b04d1")
 		(property "Reference" "C220" (at 135.89 66.04 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "100n" (at 135.89 73.66 90) (effects (font (size 1.27 1.27))))
@@ -1177,7 +1739,12 @@
 		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "R192") (unit 1))))
 	)
 	(wire (pts (xy 189.23 58.42) (xy 189.23 53.34)) (stroke (width 0) (type default)) (uuid "3a9d2db6-c52c-417d-b7b6-444d5c8c44f6"))
-	(global_label "ALT_1V2" (shape passive) (at 189.23 53.34 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "f5ec58ea-0b99-41f7-8b50-fceebb04550d"))
+	(symbol (lib_id "power:+1V2") (at 189.23 53.34 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "f5ec58ea-0b99-41f7-8b50-fceebb04550d")
+		(property "Reference" "#PWR8046" (at 189.23 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "ALT_1V2" (at 189.23 48.26 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "9c69f518-1ac0-4fca-b7f7-255fd70eb388"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "#PWR8046") (unit 1))))
+	)
 	(wire (pts (xy 189.23 66.04) (xy 189.23 71.12)) (stroke (width 0) (type default)) (uuid "d5437ba0-8a10-44b9-96ef-7d1dd02d619f"))
 	(label "ALT_FB" (at 189.23 71.12 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "1f5418dd-d576-45b6-91c6-f45666b05318"))
 	(symbol (lib_id "Device:R") (at 214.63 62.23 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "4ce1d8c4-e27a-431c-ae38-2aa60e6c6664")
@@ -1207,7 +1774,12 @@
 	)
 	(wire (pts (xy 30.48 93.98) (xy 30.48 97.79)) (stroke (width 0) (type default)) (uuid "16943edb-1b47-4879-869f-d5c01738f06e"))
 	(wire (pts (xy 30.48 105.41) (xy 30.48 109.22)) (stroke (width 0) (type default)) (uuid "9a6315b9-f604-4f45-afa1-69d596306352"))
-	(global_label "USB_HOST_5V" (shape passive) (at 30.48 93.98 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "10e460c6-5630-4bb6-bf36-56a0c4fef5e1"))
+	(symbol (lib_id "power:+5V") (at 30.48 93.98 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "10e460c6-5630-4bb6-bf36-56a0c4fef5e1")
+		(property "Reference" "#PWR8047" (at 30.48 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "USB_HOST_5V" (at 30.48 88.9 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "34665fab-9da3-48f1-ae2a-825ad3dd3cae"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "#PWR8047") (unit 1))))
+	)
 	(symbol (lib_id "Device:C") (at 52.07 101.6 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "ea9fbdfd-24ae-49a9-9931-7c799a4db70f")
 		(property "Reference" "C222" (at 58.42 100.33 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "22u / 25V" (at 58.42 102.87 0) (effects (font (size 1.27 1.27))))
@@ -1235,9 +1807,19 @@
 	(wire (pts (xy 72.39 93.98) (xy 72.39 97.79)) (stroke (width 0) (type default)) (uuid "924ff16d-9426-46ff-8467-787e33dc906d"))
 	(wire (pts (xy 72.39 105.41) (xy 72.39 109.22)) (stroke (width 0) (type default)) (uuid "1bf75647-b276-45e1-8b62-33a2117756b7"))
 	(wire (pts (xy 52.07 93.98) (xy 72.39 93.98)) (stroke (width 0) (type default)) (uuid "cf725e1e-b6f5-4f9c-9ee4-a9492a43e32a"))
-	(global_label "ALT_1V2" (shape passive) (at 72.39 93.98 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "1b6679dc-4cdb-45b0-ace6-1098c4ec9d1f"))
+	(symbol (lib_id "power:+1V2") (at 72.39 93.98 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "1b6679dc-4cdb-45b0-ace6-1098c4ec9d1f")
+		(property "Reference" "#PWR8048" (at 72.39 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "ALT_1V2" (at 72.39 88.9 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "dc25a898-8917-42ed-b022-77a9acd90cf7"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "#PWR8048") (unit 1))))
+	)
 	(wire (pts (xy 52.07 109.22) (xy 72.39 109.22)) (stroke (width 0) (type default)) (uuid "c170f928-ea18-4490-934b-10db002c4cd6"))
-	(global_label "GND" (shape passive) (at 72.39 109.22 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "23029afe-371a-4cca-a636-8bc5def94345"))
+	(symbol (lib_id "power:GND") (at 72.39 109.22 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "23029afe-371a-4cca-a636-8bc5def94345")
+		(property "Reference" "#PWR8049" (at 72.39 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 72.39 113.665 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "3f85823d-9583-4ae1-b2bc-a26c3a92c500"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "#PWR8049") (unit 1))))
+	)
 	(symbol (lib_id "power:PWR_FLAG") (at 106.68 92.71 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "d59a0c7b-58d3-4467-8de7-ce0f764bc92c")
 		(property "Reference" "#FLG0206" (at 106.68 82.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "PWR_FLAG" (at 106.68 85.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -1245,7 +1827,12 @@
 		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "#FLG0206") (unit 1))))
 	)
 	(wire (pts (xy 106.68 92.71) (xy 106.68 97.79)) (stroke (width 0) (type default)) (uuid "6acd4b7b-2e27-40aa-8a46-c1cc5847842d"))
-	(global_label "ALT_1V2" (shape passive) (at 106.68 97.79 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "7e22313d-9eda-47f8-ab27-8caf5b4ff577"))
+	(symbol (lib_id "power:+1V2") (at 106.68 97.79 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "7e22313d-9eda-47f8-ab27-8caf5b4ff577")
+		(property "Reference" "#PWR8050" (at 106.68 97.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "ALT_1V2" (at 106.68 92.71 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "378a84a1-0185-49ba-abe5-98a7f8402214"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "#PWR8050") (unit 1))))
+	)
 	(symbol (lib_id "Regulator_Linear:AP2112K-1.8") (at 69.85 139.7 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "5c086540-f153-4853-8219-8c59972def91")
 		(property "Reference" "U30" (at 69.85 128.27 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "AP2112K-1.8TRG1" (at 69.85 130.81 0) (effects (font (size 1.27 1.27))))
@@ -1273,7 +1860,12 @@
 	)
 	(wire (pts (xy 130.81 132.08) (xy 130.81 135.89)) (stroke (width 0) (type default)) (uuid "363f40be-453d-4692-9380-42f4397a3d39"))
 	(wire (pts (xy 130.81 143.51) (xy 130.81 147.32)) (stroke (width 0) (type default)) (uuid "af418815-6ebe-4273-94e6-341a0bd44614"))
-	(global_label "USB_HOST_3V3" (shape passive) (at 130.81 132.08 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "d764d0db-00b5-4671-b69d-ebcafbfd2be4"))
+	(symbol (lib_id "power:+3V3") (at 130.81 132.08 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "d764d0db-00b5-4671-b69d-ebcafbfd2be4")
+		(property "Reference" "#PWR8051" (at 130.81 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "USB_HOST_3V3" (at 130.81 127 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "a3d8ea3b-bdfb-42b5-ad80-ed33e852f6bc"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "#PWR8051") (unit 1))))
+	)
 	(symbol (lib_id "Device:C") (at 154.94 139.7 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "8e3bb87f-b8cb-488e-8c4a-dd8dca2075af")
 		(property "Reference" "C225" (at 161.29 138.43 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "4.7u" (at 161.29 140.97 0) (effects (font (size 1.27 1.27))))
@@ -1287,7 +1879,12 @@
 	)
 	(wire (pts (xy 154.94 132.08) (xy 154.94 135.89)) (stroke (width 0) (type default)) (uuid "b63dd838-efa1-48ea-8948-b7c2ee4d7164"))
 	(wire (pts (xy 154.94 143.51) (xy 154.94 147.32)) (stroke (width 0) (type default)) (uuid "9136f820-cfc1-4964-bdf2-5a2865c6003b"))
-	(global_label "ALT_1V8" (shape passive) (at 154.94 132.08 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "32ca89ac-9d3f-4f7c-8b34-08c169e59e3b"))
+	(symbol (lib_id "power:+1V8") (at 154.94 132.08 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "32ca89ac-9d3f-4f7c-8b34-08c169e59e3b")
+		(property "Reference" "#PWR8052" (at 154.94 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "ALT_1V8" (at 154.94 127 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "86ee42bb-6509-4885-9b8c-df62c62bf8fc"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "#PWR8052") (unit 1))))
+	)
 	(symbol (lib_id "Streamding_Power:TPS3808G01") (at 69.85 198.12 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "cc3852b2-ca15-4d68-b69d-6fecf6451392")
 		(property "Reference" "U31" (at 69.85 187.96 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "TPS3808G01DBVR" (at 69.85 190.5 0) (effects (font (size 1.27 1.27))))
@@ -1304,7 +1901,12 @@
 		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "U31") (unit 1))))
 	)
 	(wire (pts (xy 54.61 194.31) (xy 44.45 194.31)) (stroke (width 0) (type default)) (uuid "586a5f86-d0be-4c36-9d2d-3600ff8edeef"))
-	(global_label "USB_HOST_3V3" (shape passive) (at 44.45 194.31 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "aafd3a6b-c8b9-41c8-b064-1912bd617017"))
+	(symbol (lib_id "power:+3V3") (at 44.45 194.31 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "aafd3a6b-c8b9-41c8-b064-1912bd617017")
+		(property "Reference" "#PWR8053" (at 44.45 194.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "USB_HOST_3V3" (at 40.005 193.04 90) (effects (font (size 1.02 1.02)) (justify right)))
+		(pin "1" (uuid "5d43e680-50bf-4088-835c-48c847c7d90d"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "#PWR8053") (unit 1))))
+	)
 	(wire (pts (xy 54.61 196.85) (xy 44.45 196.85)) (stroke (width 0) (type default)) (uuid "a15fdef6-6c60-4841-b916-4a5edca7688b"))
 	(global_label "USB_HOST_EN" (shape passive) (at 44.45 196.85 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "10ee7d6c-d78d-4d12-accb-750e4c44bc44"))
 	(wire (pts (xy 54.61 199.39) (xy 44.45 199.39)) (stroke (width 0) (type default)) (uuid "50d9f35a-06e9-49f2-9b15-608d11d32f0c"))
@@ -1325,7 +1927,12 @@
 		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "R194") (unit 1))))
 	)
 	(wire (pts (xy 139.7 194.31) (xy 139.7 189.23)) (stroke (width 0) (type default)) (uuid "80e8785a-75e0-41b5-964b-e52061a7b252"))
-	(global_label "USB_HOST_3V3" (shape passive) (at 139.7 189.23 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "699343af-12c3-417f-b4bb-beca816aa908"))
+	(symbol (lib_id "power:+3V3") (at 139.7 189.23 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "699343af-12c3-417f-b4bb-beca816aa908")
+		(property "Reference" "#PWR8054" (at 139.7 189.23 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "USB_HOST_3V3" (at 139.7 184.15 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "397bd0ee-a6ea-4205-b4ac-15f496d58de5"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "#PWR8054") (unit 1))))
+	)
 	(wire (pts (xy 139.7 201.93) (xy 139.7 207.01)) (stroke (width 0) (type default)) (uuid "e80a37a9-f0e4-47d2-8d3d-839c94c88974"))
 	(global_label "ALT_RESET_N" (shape passive) (at 139.7 207.01 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "736988da-bfdd-4e46-962e-a839689ae0ef"))
 	(symbol (lib_id "Device:R") (at 171.45 198.12 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "23789346-bcf2-49b1-b181-d1434f33d2a3")
@@ -1340,7 +1947,12 @@
 		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "R195") (unit 1))))
 	)
 	(wire (pts (xy 171.45 194.31) (xy 171.45 189.23)) (stroke (width 0) (type default)) (uuid "502c8ba6-53ea-4c7d-934e-6df9cf278ddb"))
-	(global_label "ALT_1V2" (shape passive) (at 171.45 189.23 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "36d39b03-cc9b-4dff-b633-3ee2d60a2573"))
+	(symbol (lib_id "power:+1V2") (at 171.45 189.23 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "36d39b03-cc9b-4dff-b633-3ee2d60a2573")
+		(property "Reference" "#PWR8055" (at 171.45 189.23 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "ALT_1V2" (at 171.45 184.15 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "a6b46d9c-642f-469f-957b-40a8f5a9b623"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "#PWR8055") (unit 1))))
+	)
 	(wire (pts (xy 171.45 201.93) (xy 171.45 207.01)) (stroke (width 0) (type default)) (uuid "fc41b0c7-8c26-4a77-be59-286b2c5593e4"))
 	(label "ALT_SENSE" (at 171.45 207.01 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "bdea0696-f628-496e-a732-51662f44c6e7"))
 	(symbol (lib_id "Device:R") (at 203.2 198.12 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "191bffc8-fe20-4200-be78-7593e48bf1df")
@@ -1370,26 +1982,46 @@
 	)
 	(wire (pts (xy 234.95 190.5) (xy 234.95 194.31)) (stroke (width 0) (type default)) (uuid "e417a6c8-d7ca-40de-b3e0-fda80148073a"))
 	(wire (pts (xy 234.95 201.93) (xy 234.95 205.74)) (stroke (width 0) (type default)) (uuid "f5acfe05-ae96-40ff-b45c-9d4995f11c7d"))
-	(global_label "USB_HOST_3V3" (shape passive) (at 234.95 190.5 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "c06367da-8c82-4079-a780-322a7d5b0ce4"))
+	(symbol (lib_id "power:+3V3") (at 234.95 190.5 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "c06367da-8c82-4079-a780-322a7d5b0ce4")
+		(property "Reference" "#PWR8056" (at 234.95 190.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "USB_HOST_3V3" (at 234.95 185.42 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "f7d4cfe9-c936-4376-ac2a-04ed386cd1d2"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "#PWR8056") (unit 1))))
+	)
 	(wire (pts (xy 80.01 68.58) (xy 87.63 68.58)) (stroke (width 0) (type default)) (uuid "9058fc08-1624-48c0-bde3-0a3846fcd032"))
 	(label "ALT_FB" (at 87.63 68.58 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "f216b593-b37c-48bd-a175-b2e937f41335"))
 	(wire (pts (xy 59.69 68.58) (xy 52.07 68.58)) (stroke (width 0) (type default)) (uuid "7ef3c564-3101-4940-810c-bed30102fb40"))
 	(global_label "USB_HOST_EN" (shape passive) (at 52.07 68.58 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "1db0d4c6-89d4-4106-a7cb-9c366f7308af"))
 	(wire (pts (xy 59.69 63.5) (xy 52.07 63.5)) (stroke (width 0) (type default)) (uuid "0ace2cde-e957-4865-9888-8780452503f1"))
-	(global_label "USB_HOST_5V" (shape passive) (at 52.07 63.5 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "aa4cfb0b-f2ff-4b1e-8bf2-8f9e3a928371"))
+	(symbol (lib_id "power:+5V") (at 52.07 63.5 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "aa4cfb0b-f2ff-4b1e-8bf2-8f9e3a928371")
+		(property "Reference" "#PWR8057" (at 52.07 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "USB_HOST_5V" (at 52.07 58.42 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "59e5730f-85be-43a0-9b23-3a6c08d97e20"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "#PWR8057") (unit 1))))
+	)
 	(wire (pts (xy 69.85 73.66) (xy 69.85 78.74)) (stroke (width 0) (type default)) (uuid "995101af-ac2d-4906-90bd-8488c63a6947"))
 	(wire (pts (xy 80.01 63.5) (xy 87.63 63.5)) (stroke (width 0) (type default)) (uuid "3fa67d78-22d1-40db-b4d7-45cd9ee9810f"))
 	(label "ALT_SW" (at 87.63 63.5 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "4741dcf1-91cb-4171-b116-cd84b99b0783"))
 	(wire (pts (xy 80.01 66.04) (xy 87.63 66.04)) (stroke (width 0) (type default)) (uuid "cc5370c8-d8f7-4cdb-9a97-05dce60380df"))
 	(label "ALT_BST" (at 87.63 66.04 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "d4972555-f5d1-4730-8fc9-410bd8ffc081"))
 	(wire (pts (xy 62.23 137.16) (xy 54.61 137.16)) (stroke (width 0) (type default)) (uuid "55860bea-d0d5-4efc-9004-55f5f889a4b6"))
-	(global_label "USB_HOST_3V3" (shape passive) (at 54.61 137.16 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "f6895caa-e68f-4de7-8b1c-039224e9f9fc"))
+	(symbol (lib_id "power:+3V3") (at 54.61 137.16 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "f6895caa-e68f-4de7-8b1c-039224e9f9fc")
+		(property "Reference" "#PWR8058" (at 54.61 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "USB_HOST_3V3" (at 50.165 135.89 90) (effects (font (size 1.02 1.02)) (justify right)))
+		(pin "1" (uuid "11b33473-b8fb-4746-af88-4a265a11da00"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "#PWR8058") (unit 1))))
+	)
 	(wire (pts (xy 69.85 147.32) (xy 69.85 152.4)) (stroke (width 0) (type default)) (uuid "63d31705-90b5-49e7-a918-c6f560faf819"))
 	(wire (pts (xy 62.23 139.7) (xy 54.61 139.7)) (stroke (width 0) (type default)) (uuid "0750b86c-d301-4891-82f9-fd91b62a10aa"))
 	(global_label "USB_HOST_EN" (shape passive) (at 54.61 139.7 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "25d4b513-b215-42b9-8d92-e063a3aa6fe4"))
 	(no_connect (at 74.93 139.7) (uuid "cc1598ff-6d05-4045-9370-8bad258587e9"))
 	(wire (pts (xy 77.47 137.16) (xy 85.09 137.16)) (stroke (width 0) (type default)) (uuid "36ab14eb-0e7f-4689-a713-3e94fb4c8832"))
-	(global_label "ALT_1V8" (shape passive) (at 85.09 137.16 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "4035c2fe-b9d4-4bfc-93c2-8b25ed755af7"))
+	(symbol (lib_id "power:+1V8") (at 85.09 137.16 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "4035c2fe-b9d4-4bfc-93c2-8b25ed755af7")
+		(property "Reference" "#PWR8059" (at 85.09 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "ALT_1V8" (at 85.09 132.08 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "630c3876-3011-4bcc-8566-be0fa7cae5e9"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/a6f9a9c4-0296-4f97-9a13-3262864801cf" (reference "#PWR8059") (unit 1))))
+	)
 	(text "Framework slot power" (exclude_from_sim no) (at 22.86 19.05 0) (effects (font (size 2.54 2.54) (bold yes)) (justify left)) (uuid "1a32137b-e7ab-4725-adfd-038d0c2ef41d"))
 	(polyline (pts (xy 22.86 24.13) (xy 396.24 24.13)) (stroke (width 0.254) (type solid)) (fill (type none)) (uuid "a6c6ad6b-cb68-4741-9ba6-5db7e96b1ee0"))
 	(text "1.2 V core supply" (exclude_from_sim no) (at 22.86 40.64 0) (effects (font (size 1.52 1.52) (bold yes)) (justify left)) (uuid "0b68462e-ec97-4f98-a903-73f8ebf165d4"))

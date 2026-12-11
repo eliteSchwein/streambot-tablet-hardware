@@ -1010,6 +1010,285 @@
 			)
 			(embedded_fonts no)
 		)
+
+		(symbol "power:+5V"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "+5V_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "+5V_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "power:+3V3"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "+3V3_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "+3V3_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	)
 	(text "J5 pad numbers match CM5 pin numbers. On J6, the number before each signal is the CM5 pin number." (exclude_from_sim no) (at 46.99 29.21 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "7e39cff3-341f-4b53-9c99-f44077bd0de5"))
 	(text "Use open-drain I²C on RP2350A GPIO4 (SDA) and GPIO5 (SCL). The CM5 provides the 1.8 kΩ pull-ups." (exclude_from_sim no) (at 46.99 34.29 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8c8a9184-9bb8-45dd-9ccd-5f8f91238635"))
@@ -1207,25 +1486,51 @@
 	(no_connect (at 77.47 146.05) (uuid "79df4193-1edd-4cb8-8ff5-1ddfada7a6d7"))
 	(no_connect (at 153.67 146.05) (uuid "11f4d2e1-42bc-409e-8703-1ec5a478ca15"))
 	(wire (pts (xy 77.47 148.59) (xy 62.23 148.59)) (stroke (width 0) (type default)) (uuid "d4c4d1da-af8e-4402-8072-f3d197f571ed"))
-	(global_label "SOM_5V" (shape passive) (at 62.23 148.59 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "25a14cd9-7440-46f1-990b-e87a5868138d"))
+	(symbol (lib_id "power:+5V") (at 62.23 146.05 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "25a14cd9-7440-46f1-990b-e87a5868138d")
+		(property "Reference" "#PWR8042" (at 62.23 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "SOM_5V" (at 62.23 140.97 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "b2bfe379-e211-4527-aa81-3457dc6d28ae"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/27ca6b9c-6723-44b1-af54-0cac2b93bf9f" (reference "#PWR8042") (unit 1))))
+	)
+	(wire (pts (xy 62.23 146.05) (xy 62.23 148.59)) (stroke (width 0) (type default)) (uuid "afc8d2f5-422e-4286-bf2d-793711d32f8b"))
+	(wire (pts (xy 62.23 148.59) (xy 62.23 151.13)) (stroke (width 0) (type default)) (uuid "77b24127-df2a-4297-a31a-11ff1e95da56"))
+	(wire (pts (xy 62.23 151.13) (xy 62.23 153.67)) (stroke (width 0) (type default)) (uuid "20063424-243f-466c-acc0-57da478d8748"))
+	(wire (pts (xy 62.23 153.67) (xy 62.23 156.21)) (stroke (width 0) (type default)) (uuid "3d58a648-ea73-4212-9995-e8e5531580df"))
+	(wire (pts (xy 62.23 156.21) (xy 62.23 158.75)) (stroke (width 0) (type default)) (uuid "e58971fe-4dd3-4484-a35b-4d3f16edaeee"))
+	(wire (pts (xy 62.23 158.75) (xy 62.23 161.29)) (stroke (width 0) (type default)) (uuid "6134378c-8735-4afc-8346-75089d0b194f"))
+	(junction (at 62.23 148.59) (diameter 0) (color 0 0 0 0) (uuid "02903b42-1574-4d84-9d4a-45b3a14cc396"))
+	(junction (at 62.23 151.13) (diameter 0) (color 0 0 0 0) (uuid "076f5472-4ead-400b-a827-b721bbe39336"))
+	(junction (at 62.23 153.67) (diameter 0) (color 0 0 0 0) (uuid "a794d5a5-f172-476a-8fd7-d22687e7222d"))
+	(junction (at 62.23 156.21) (diameter 0) (color 0 0 0 0) (uuid "f589e0f7-64ee-480a-9941-bb27e948a836"))
+	(junction (at 62.23 158.75) (diameter 0) (color 0 0 0 0) (uuid "0dc477fd-80d0-4722-ae3a-c63160b875ec"))
 	(wire (pts (xy 153.67 148.59) (xy 162.56 148.59)) (stroke (width 0) (type default)) (uuid "ceba75d5-2aa5-479a-a537-d739c2914289"))
-	(global_label "CM5_3V3" (shape passive) (at 162.56 148.59 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "17f00ec2-649f-442f-8eee-39cdd24c20ab"))
+	(symbol (lib_id "power:+3V3") (at 162.56 146.05 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "17f00ec2-649f-442f-8eee-39cdd24c20ab")
+		(property "Reference" "#PWR8043" (at 162.56 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "CM5_3V3" (at 162.56 140.97 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "a1c046cd-1213-4d92-bd11-e2bbbb4d7ec3"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/27ca6b9c-6723-44b1-af54-0cac2b93bf9f" (reference "#PWR8043") (unit 1))))
+	)
+	(wire (pts (xy 162.56 146.05) (xy 162.56 148.59)) (stroke (width 0) (type default)) (uuid "d55cb1b2-dcc9-4a18-8092-bb046dbc249e"))
+	(wire (pts (xy 162.56 148.59) (xy 162.56 156.21)) (stroke (width 0) (type default)) (uuid "4f767f56-c52d-4b5d-a313-7c886e80a716"))
+	(wire (pts (xy 162.56 156.21) (xy 162.56 158.75)) (stroke (width 0) (type default)) (uuid "748932e2-0a11-4643-b1ab-380e690f0842"))
+	(junction (at 162.56 148.59) (diameter 0) (color 0 0 0 0) (uuid "80e0610a-3501-4d54-9109-920ca9af2bcf"))
+	(junction (at 162.56 156.21) (diameter 0) (color 0 0 0 0) (uuid "d2e850e8-053a-46e4-b951-d0e8b32b67a8"))
 	(wire (pts (xy 77.47 151.13) (xy 62.23 151.13)) (stroke (width 0) (type default)) (uuid "28617aa6-639e-49f4-ab57-a3b5bee6f5cf"))
-	(global_label "SOM_5V" (shape passive) (at 62.23 151.13 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "6ef318ee-1c79-422a-8671-8bc3b772015c"))
+
 	(no_connect (at 153.67 151.13) (uuid "8b06d54a-4428-4f92-ae96-49e718d7037d"))
 	(wire (pts (xy 77.47 153.67) (xy 62.23 153.67)) (stroke (width 0) (type default)) (uuid "7aa495e3-6148-46aa-8f9b-3809b9a04fd0"))
-	(global_label "SOM_5V" (shape passive) (at 62.23 153.67 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "48df0c9d-300d-414d-8c15-cc564f0dce2b"))
+
 	(no_connect (at 153.67 153.67) (uuid "533642f6-a68d-4b5e-8077-c08610872b60"))
 	(wire (pts (xy 77.47 156.21) (xy 62.23 156.21)) (stroke (width 0) (type default)) (uuid "8ef71950-c30a-4d84-97b6-7a7d9a581d03"))
-	(global_label "SOM_5V" (shape passive) (at 62.23 156.21 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "af3b2245-c0f2-4ac0-883a-7b4971e3c3a5"))
+
 	(wire (pts (xy 153.67 156.21) (xy 162.56 156.21)) (stroke (width 0) (type default)) (uuid "30011545-5ea5-4fc6-bc6d-7534d176fbaa"))
-	(global_label "CM5_3V3" (shape passive) (at 162.56 156.21 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "e57151bb-9240-47b8-b743-db47e7f6b5c7"))
+
 	(wire (pts (xy 77.47 158.75) (xy 62.23 158.75)) (stroke (width 0) (type default)) (uuid "01d46f5b-42df-4056-a9f0-6fac48f3d2ff"))
-	(global_label "SOM_5V" (shape passive) (at 62.23 158.75 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "a7dac0da-f7b3-46a7-ac7a-5ef401560803"))
+
 	(wire (pts (xy 153.67 158.75) (xy 162.56 158.75)) (stroke (width 0) (type default)) (uuid "6b9a27b0-53fc-4e91-a80a-7aa86c2250dc"))
-	(global_label "CM5_3V3" (shape passive) (at 162.56 158.75 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "c6d500c7-1dba-4f32-9bfb-1caf6d0d314f"))
+
 	(wire (pts (xy 77.47 161.29) (xy 62.23 161.29)) (stroke (width 0) (type default)) (uuid "12ba2bd7-8edb-42b4-9610-e54bddca9a8e"))
-	(global_label "SOM_5V" (shape passive) (at 62.23 161.29 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "74331d0e-3e73-4d43-a006-7f51ac50e5bd"))
+
 	(no_connect (at 153.67 161.29) (uuid "775a282e-f4a7-4477-8637-9d0223c29d1d"))
 	(no_connect (at 77.47 163.83) (uuid "95563cc4-89f5-453d-8f99-0a18ac0f6b9c"))
 	(no_connect (at 153.67 163.83) (uuid "f287612a-b3ad-45c5-b03c-6e8aef19b64d"))
@@ -1408,38 +1713,13 @@
 	(no_connect (at 330.2 171.45) (uuid "d6fdc977-7c3f-4490-abdc-5a1126aa88c8"))
 	(wire (pts (xy 254 173.99) (xy 245.11 173.99)) (stroke (width 0) (type default)) (uuid "545ef6ac-f5fb-43b6-bab9-61b93c711137"))
 	(wire (pts (xy 330.2 173.99) (xy 339.09 173.99)) (stroke (width 0) (type default)) (uuid "d6066ac1-8a43-41bc-b516-f0fe541f2d4c"))
-	(text "Use regulated 5 V at J7. Size the supply for the module and AX210 together." (exclude_from_sim no) (at 46.99 201.93 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4c100ae0-98cc-46bb-9a88-7a6bd289abe1"))
-	(symbol (lib_id "Connector:Screw_Terminal_01x02") (at 80.01 215.9 0) (unit 1)
-		(in_bom yes) (on_board yes) (dnp no)
-		(uuid "bea18659-915e-41e7-9732-ea51dbc0e7b4")
-		(property "Reference" "J7" (at 80.01 210.82 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "CM5 5 V input" (at 80.01 213.36 0) (effects (font (size 1.02 1.02))))
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal" (at 80.01 215.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "" (at 80.01 215.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Description" "Phoenix Contact MKDS 1.5/2-5.08 screw terminal" (at 80.01 215.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Manufacturer" "Phoenix Contact" (at 80.01 215.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "MPN" "1715721" (at 80.01 215.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC Part #" "C480516" (at 80.01 215.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "JLCPCB Library" "Extended" (at 80.01 215.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(pin "1" (uuid "d8a906ff-e5af-49ad-bf6a-f6070808fd33"))
-		(pin "2" (uuid "ad006ac4-f64a-41d6-b2f2-48daff1a4280"))
-		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/27ca6b9c-6723-44b1-af54-0cac2b93bf9f" (reference "J7") (unit 1))))
-	)
-	(symbol (lib_id "power:GND") (at 59.69 222.25 0) (unit 1)
-		(in_bom yes) (on_board yes) (dnp no)
-		(uuid "02c59295-cf77-49ae-afe8-d826586f2719")
-		(property "Reference" "#PWR0103" (at 59.69 222.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "GND" (at 59.69 226.06 0) (effects (font (size 1.02 1.02))))
-		(property "Footprint" "" (at 59.69 222.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "" (at 59.69 222.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Description" "" (at 59.69 222.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(pin "1" (uuid "1299a576-4006-4cbd-9e1b-75bfbd3f5619"))
-		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/27ca6b9c-6723-44b1-af54-0cac2b93bf9f" (reference "#PWR0103") (unit 1))))
-	)
-	(wire (pts (xy 59.69 215.9) (xy 74.93 215.9)) (stroke (width 0) (type default)) (uuid "7697b8df-9bac-4994-8646-16e9fa560a76"))
-	(global_label "SOM_5V" (shape passive) (at 59.69 215.9 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "7ef6b9d0-484a-4122-a94b-638dcd4e51ef"))
-	(wire (pts (xy 59.69 218.44) (xy 74.93 218.44)) (stroke (width 0) (type default)) (uuid "c1b8e9d0-3ab4-4b70-87fc-2875d84a79b1"))
-	(wire (pts (xy 59.69 218.44) (xy 59.69 222.25)) (stroke (width 0) (type default)) (uuid "c8fce0fc-0357-4050-be6a-33f5a2225d13"))
+
+
+
+
+
+
+
 	(text "CM5 power-button driver" (exclude_from_sim no) (at 132.08 197.485 0) (effects (font (size 1.52 1.52) (bold yes)) (justify left)) (uuid "4635e8cf-b715-4a37-8a6a-312c7c87916d"))
 	(symbol (lib_id "Transistor_FET:AO3400A") (at 182.88 226.06 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "3942527f-010a-4cae-af86-d39a47ced3e7")
 		(property "Reference" "Q3" (at 191.77 224.79 0) (effects (font (size 1.27 1.27))))
@@ -1489,7 +1769,12 @@
 	(wire (pts (xy 166.37 241.3) (xy 166.37 247.65)) (stroke (width 0) (type default)) (uuid "29b8de30-fbba-4eae-8731-d3097b3413bb"))
 	(wire (pts (xy 166.37 247.65) (xy 185.42 247.65)) (stroke (width 0) (type default)) (uuid "22345694-0fa3-490a-a3d4-5d12e387f526"))
 	(wire (pts (xy 185.42 247.65) (xy 185.42 231.14)) (stroke (width 0) (type default)) (uuid "c3c9c85b-08ff-4d65-91bc-e0e7d8da660a"))
-	(global_label "GND" (shape passive) (at 185.42 247.65 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "686503a5-b971-4949-8a30-56bad108ae51"))
+	(symbol (lib_id "power:GND") (at 185.42 247.65 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "686503a5-b971-4949-8a30-56bad108ae51")
+		(property "Reference" "#PWR8044" (at 185.42 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 185.42 252.095 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "3a5e0437-37f5-47ad-9e16-97875dc7a416"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/27ca6b9c-6723-44b1-af54-0cac2b93bf9f" (reference "#PWR8044") (unit 1))))
+	)
 	(text "RP2350A GPIO8 high pulls J5.92 low." (exclude_from_sim no) (at 132.08 254 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "926735c0-d852-49ce-afd3-4c0213479cad"))
 	(text "R40 holds Q3 off while GPIO8 is high impedance." (exclude_from_sim no) (at 132.08 259.08 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b9b38b82-61ed-46d7-b9f2-2ad1a2d05290"))
 	(wire (pts (xy 254 52.07) (xy 218.44 52.07)) (stroke (width 0) (type default)) (uuid "c53c9635-5cdb-46c3-a61c-b4d62b4c95c9"))

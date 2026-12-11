@@ -6105,377 +6105,7 @@
 		(embedded_fonts no)
 	)
 
-		(symbol "Connector_Generic_MountingPin:Conn_01x08_MountingPin"
-		(pin_names
-			(offset 1.016)
-			(hide yes)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "J"
-			(at 0 10.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x08_MountingPin"
-			(at 1.27 -12.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connectable mounting pin connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "connector"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Connector*:*_1x??-1MP*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "Conn_01x08_MountingPin_1_1"
-			(rectangle
-				(start -1.27 8.89)
-				(end 1.27 -11.43)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(rectangle
-				(start -1.27 7.747)
-				(end 0 7.493)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 5.207)
-				(end 0 4.953)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 2.667)
-				(end 0 2.413)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 0.127)
-				(end 0 -0.127)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 -2.413)
-				(end 0 -2.667)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 -4.953)
-				(end 0 -5.207)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 -7.493)
-				(end 0 -7.747)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 -10.033)
-				(end 0 -10.287)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.016 -12.192) (xy 1.016 -12.192)
-				)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(text "Mounting"
-				(at 0 -11.811 0)
-				(effects
-					(font
-						(size 0.381 0.381)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 7.62 0)
-				(length 3.81)
-				(name "Pin_1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 5.08 0)
-				(length 3.81)
-				(name "Pin_2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 2.54 0)
-				(length 3.81)
-				(name "Pin_3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 0 0)
-				(length 3.81)
-				(name "Pin_4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 -2.54 0)
-				(length 3.81)
-				(name "Pin_5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 -5.08 0)
-				(length 3.81)
-				(name "Pin_6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 -7.62 0)
-				(length 3.81)
-				(name "Pin_7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 -10.16 0)
-				(length 3.81)
-				(name "Pin_8"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "8"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -15.24 90)
-				(length 3.048)
-				(name "MountPin"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "MP"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
+
 		(symbol "Transistor_FET:Q_NMOS_GSD"
 		(pin_names
 			(offset 0)
@@ -7134,6 +6764,338 @@
 					)
 				)
 				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "Connector_Generic:Conn_02x04_Odd_Even"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 1.27 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x04_Odd_Even"
+			(at 1.27 -7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x04, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_2x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_02x04_Odd_Even_1_1"
+			(rectangle
+				(start -1.27 3.81)
+				(end 3.81 -6.35)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 2.667)
+				(end 2.54 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 0.127)
+				(end 2.54 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 -2.413)
+				(end 2.54 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 -4.953)
+				(end 2.54 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 2.54 180)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 0 180)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -2.54 180)
+				(length 3.81)
+				(name "Pin_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -5.08 180)
+				(length 3.81)
+				(name "Pin_8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -25428,13 +25390,13 @@
 	(hierarchical_label "GPIO3" (shape bidirectional) (at 120.65 81.28 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "e3cbfc77-c0b4-4e9a-9ea0-cad6e69163e8"))
 	(wire (pts (xy 120.65 81.28) (xy 148.59 81.28)) (stroke (width 0) (type default)) (uuid "4166b51a-cdf2-4022-86e4-025afd401b00"))
 	(label "GPIO3" (at 148.59 81.28 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "e1834630-33a1-44c4-9f41-3570a4c83f91"))
-	(symbol (lib_id "Device:R") (at 68.5800 218.4400 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "15c28e3c-d748-4446-b917-0507f422ac35")
-		(property "Reference" "R38" (at 73.6600 217.1700 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "10k" (at 73.6600 219.7100 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 68.5800 218.4400 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC Part #" "C25744" (at 68.5800 218.4400 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "JLCPCB Library" "Basic" (at 68.5800 218.4400 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "MPN" "0402WGF1002TCE" (at 68.5800 218.4400 0) (effects (font (size 1.27 1.27)) (hide yes)))
+	(symbol (lib_id "Device:R") (at 81.2800 218.4400 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "15c28e3c-d748-4446-b917-0507f422ac35")
+		(property "Reference" "R38" (at 86.3600 217.1700 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "10k" (at 86.3600 219.7100 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 81.2800 218.4400 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part #" "C25744" (at 81.2800 218.4400 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "JLCPCB Library" "Basic" (at 81.2800 218.4400 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "0402WGF1002TCE" (at 81.2800 218.4400 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "3df46384-27ea-456d-9996-cdf93c4a998e"))
 		(pin "2" (uuid "44640484-d028-410d-9742-4b0e4ca8f54b"))
 		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/144d5c9d-f374-45cc-8075-e46cd2b90a7a" (reference "R38") (unit 1))))
@@ -25445,40 +25407,55 @@
 	(text "CM5 button drive" (exclude_from_sim no) (at 161.29 91.44 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "700f6302-8fa1-4963-8903-ec43516aaadd"))
 	(text "RP2350A controller" (exclude_from_sim no) (at 22.86 19.05 0) (effects (font (size 2.54 2.54) (bold yes)) (justify left)) (uuid "3941c811-890c-4208-a374-23e1e8b543ca"))
 	(polyline (pts (xy 22.86 24.13) (xy 396.24 24.13)) (stroke (width 0.254) (type solid)) (fill (type none)) (uuid "86de7940-cb4b-4b6f-882a-0aacccac6951"))
-	(text "Framework Laptop 12 power button and LED" (exclude_from_sim no) (at 22.86 203.2 0) (effects (font (size 1.52 1.52) (bold yes)) (justify left)) (uuid "d7629f68-a90a-4c9e-a459-9ca46c42eaef"))
-	(text "J11 uses a pin-for-pin adapter harness to the Framework daughterboard." (exclude_from_sim no) (at 22.86 208.28 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "efa42b88-e583-464d-b58b-2e571f1e0f78"))
-	(symbol (lib_id "Connector_Generic_MountingPin:Conn_01x08_MountingPin") (at 34.29 226.06 0) (mirror y) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "882dd305-f684-4274-b5a9-ebb1c3a77469")
-		(property "Reference" "J11" (at 34.29 213.36 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "Framework 12 harness" (at 34.29 215.9 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "Connector_JST:JST_SH_SM08B-SRSS-TB_1x08-1MP_P1.00mm_Horizontal" (at 34.29 226.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "MPN" "SM08B-SRSS-TB(LF)(SN)" (at 34.29 226.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC Part #" "C160407" (at 34.29 226.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "JLCPCB Library" "Extended" (at 34.29 226.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(pin "1" (uuid "be393fef-8495-4358-8dcb-553fcb4a882f"))
-		(pin "2" (uuid "91a6b7ce-c62d-44c1-b45e-4e2e2c6261c8"))
-		(pin "3" (uuid "62143e12-3e30-453a-ac7b-3aa653253f8e"))
-		(pin "4" (uuid "7a2490d4-2c67-4244-abc2-6d2aca5daa1c"))
-		(pin "5" (uuid "7ab3b213-9037-4709-bf76-083dba11eeba"))
-		(pin "6" (uuid "92d0ff20-873e-455b-a069-933d2706ac48"))
-		(pin "7" (uuid "e569fb6c-8005-4b65-878a-08d26eae578b"))
-		(pin "8" (uuid "904a9b89-8779-4f81-b737-cd5dc9db79df"))
-		(pin "MP" (uuid "d729e652-3acb-4b3e-8b5d-8b5fe6367089"))
+	(text "Framework Laptop 12 power button, LED and fingerprint" (exclude_from_sim no) (at 22.86 203.2 0) (effects (font (size 1.52 1.52) (bold yes)) (justify left)) (uuid "d7629f68-a90a-4c9e-a459-9ca46c42eaef"))
+	(text "J11 mates with the module pogo contacts. Use ENIG on the eight PCB pads." (exclude_from_sim no) (at 22.86 208.28 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "efa42b88-e583-464d-b58b-2e571f1e0f78"))
+	(symbol (lib_id "Connector_Generic:Conn_02x04_Odd_Even") (at 55.88 228.6 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "882dd305-f684-4274-b5a9-ebb1c3a77469")
+		(property "Reference" "J11" (at 55.88 219.71 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Framework 12 pogo pads" (at 55.88 222.25 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Streamding_Power:FW12_Power_Button_Pogo_2x04" (at 55.88 228.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "a62c926e-ff8f-4000-92ba-16d20a9b832b"))
+		(pin "2" (uuid "6737eff8-137b-4672-b5c5-96b17820a3e5"))
+		(pin "3" (uuid "d53e4b24-1c06-4cb3-854a-f710cc07cfbd"))
+		(pin "4" (uuid "909847a5-3b78-49e5-b9ad-0657a7a7b174"))
+		(pin "5" (uuid "bd3c3bea-74d5-43a4-9708-614153ec0ec7"))
+		(pin "6" (uuid "2b6cef14-1486-479b-8d66-3455185ef486"))
+		(pin "7" (uuid "61a751bf-3536-42bb-89db-e5c0e7ec5ee5"))
+		(pin "8" (uuid "a1240cc2-aea3-4d64-9e7d-9e8b90302133"))
 		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/144d5c9d-f374-45cc-8075-e46cd2b90a7a" (reference "J11") (unit 1))))
 	)
-	(no_connect (at 39.37 220.98) (uuid "4e3bb080-4835-42e8-b34d-73f0efde5ed2"))
-	(wire (pts (xy 39.37 226.06) (xy 46.99 226.06)) (stroke (width 0) (type default)) (uuid "8e325446-0b8c-4316-8fb7-63ed8ef9c2bb"))
-	(global_label "GND" (shape passive) (at 46.99 226.06 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "124e0043-e15c-4bf1-9114-fed0845f8967"))
-	(wire (pts (xy 39.37 231.14) (xy 68.58 231.14)) (stroke (width 0) (type default)) (uuid "aa9d957d-9d48-45cc-b2a0-d4bba9402347"))
-	(label "FW12_BTN_N" (at 68.58 231.14 0) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "0b3021e0-1458-4877-88ef-7c3411cdb5cc"))
-	(wire (pts (xy 39.37 233.68) (xy 46.99 233.68)) (stroke (width 0) (type default)) (uuid "520aa1b0-8e57-44c8-9ad6-84f430278198"))
-	(label "FW12_LED_PWM" (at 46.99 233.68 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "68101a75-80ca-4eb8-a4a8-7bad20db40c7"))
-	(wire (pts (xy 39.37 236.22) (xy 46.99 236.22)) (stroke (width 0) (type default)) (uuid "a5e82c98-675d-48ba-bc47-fba1df24dca4"))
-	(label "FW12_LED_5V" (at 46.99 236.22 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "9f8a4d25-e82c-4bb2-b15a-ef1ce27936e1"))
-	(wire (pts (xy 34.29 241.3) (xy 34.29 248.92)) (stroke (width 0) (type default)) (uuid "ca561ac9-22b7-472f-992d-7d0bfdaa118d"))
-	(global_label "GND" (shape passive) (at 34.29 248.92 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "3bbadf09-a739-40a3-be16-d7803cb78932"))
-	(wire (pts (xy 68.58 214.63) (xy 68.58 210.82)) (stroke (width 0) (type default)) (uuid "1e7c2aa9-a0de-483a-910d-476b4da6396a"))
-	(global_label "+3V3" (shape passive) (at 68.58 210.82 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "2029e8ac-6029-40bb-89ce-9a81cc781deb"))
-	(wire (pts (xy 68.58 222.25) (xy 68.58 231.14)) (stroke (width 0) (type default)) (uuid "ff355fb9-6e74-4014-8087-275f9076c6a0"))
+	(wire (pts (xy 50.8 226.06) (xy 43.18 226.06)) (stroke (width 0) (type default)) (uuid "bd642312-9424-4b6e-8507-f6d0bbcb2511"))
+	(global_label "FPR_USB_D+" (shape passive) (at 43.18 226.06 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "17c8a763-661c-4130-a786-76333d4a510b"))
+	(wire (pts (xy 50.8 228.6) (xy 43.18 228.6)) (stroke (width 0) (type default)) (uuid "ae898927-6a71-45c0-8299-a1111009e7ff"))
+	(global_label "FPR_USB_D-" (shape passive) (at 43.18 228.6 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "344b0ee0-1fa9-4cf2-86e4-35fce617c3b7"))
+	(wire (pts (xy 50.8 231.14) (xy 43.18 231.14)) (stroke (width 0) (type default)) (uuid "8ded7c5c-4030-4049-9e5d-1606cdb688b5"))
+	(symbol (lib_id "power:+3V3") (at 43.18 231.14 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "ee308c03-e9f2-46f9-847a-8e81f43c28dd")
+		(property "Reference" "#PWR8228" (at 43.18 231.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "FW12_FPR_3V3" (at 38.735 229.87 90) (effects (font (size 1.02 1.02)) (justify right)))
+		(pin "1" (uuid "eb0051c9-927b-494b-997c-4f0e399372a3"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/144d5c9d-f374-45cc-8075-e46cd2b90a7a" (reference "#PWR8228") (unit 1))))
+	)
+	(wire (pts (xy 50.8 233.68) (xy 43.18 233.68)) (stroke (width 0) (type default)) (uuid "c27f5286-d878-4903-b43e-42e2e030da3f"))
+	(label "FW12_LED_PWM" (at 43.18 233.68 0) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "3b012b84-14da-4264-b635-5854665e2048"))
+	(wire (pts (xy 63.5 228.6) (xy 71.12 228.6)) (stroke (width 0) (type default)) (uuid "68de0865-7424-4656-a2b4-1aa44ace06ea"))
+	(symbol (lib_id "power:GND") (at 71.12 228.6 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "86f4468b-ab78-4cb7-b522-43bd47976b9a")
+		(property "Reference" "#PWR8229" (at 71.12 228.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 71.12 233.045 0) (effects (font (size 1.02 1.02)) (hide yes)))
+		(pin "1" (uuid "c0da3d1a-0a42-421c-95ae-9828465e2709"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/144d5c9d-f374-45cc-8075-e46cd2b90a7a" (reference "#PWR8229") (unit 1))))
+	)
+	(wire (pts (xy 63.5 233.68) (xy 71.12 233.68)) (stroke (width 0) (type default)) (uuid "2c491f70-8f0a-48c5-905b-042492cd2d3b"))
+	(label "FW12_LED_5V" (at 71.12 233.68 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "c925a312-6455-4ffb-b371-753408a01327"))
+	(no_connect (at 63.5 226.06) (uuid "21fc1177-9d33-4b55-96d0-250eb9960dd0"))
+	(wire (pts (xy 63.5 231.14) (xy 81.28 231.14)) (stroke (width 0) (type default)) (uuid "2af813e6-3a7d-419c-bfd6-2e237d55ff89"))
+	(label "FW12_BTN_N" (at 81.28 231.14 0) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "6c6a5b05-b8f9-4177-a6d9-0deb83cdc235"))
+	(wire (pts (xy 81.28 214.63) (xy 81.28 210.82)) (stroke (width 0) (type default)) (uuid "1e7c2aa9-a0de-483a-910d-476b4da6396a"))
+	(symbol (lib_id "power:+3V3") (at 81.28 210.82 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "2029e8ac-6029-40bb-89ce-9a81cc781deb")
+		(property "Reference" "#PWR8230" (at 81.28 210.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "+3V3" (at 81.28 205.74 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "3cc0ec21-8313-4f2c-a110-262be490809b"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/144d5c9d-f374-45cc-8075-e46cd2b90a7a" (reference "#PWR8230") (unit 1))))
+	)
+	(wire (pts (xy 81.28 222.25) (xy 81.28 231.14)) (stroke (width 0) (type default)) (uuid "ff355fb9-6e74-4014-8087-275f9076c6a0"))
 	(symbol (lib_id "Device:R") (at 113.03 247.65 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "4320cc8c-158c-4f59-819e-b8f275ae3f82")
 		(property "Reference" "R197" (at 113.03 243.205 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "330" (at 113.03 252.095 90) (effects (font (size 1.27 1.27))))
@@ -25491,7 +25468,12 @@
 		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/144d5c9d-f374-45cc-8075-e46cd2b90a7a" (reference "R197") (unit 1))))
 	)
 	(wire (pts (xy 109.22 247.65) (xy 99.06 247.65)) (stroke (width 0) (type default)) (uuid "a5b8251b-1743-4e03-8b15-5aae82c778ba"))
-	(global_label "VBUS" (shape passive) (at 99.06 247.65 180) (effects (font (size 1.02 1.02)) (justify right)) (uuid "082ad3db-661f-43f7-b3e1-a853bb1eb1bd"))
+	(symbol (lib_id "power:VBUS") (at 99.06 247.65 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "082ad3db-661f-43f7-b3e1-a853bb1eb1bd")
+		(property "Reference" "#PWR8231" (at 99.06 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "VBUS" (at 99.06 242.57 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "c56a22b8-8455-4717-9d3e-b49094a7a5f6"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/144d5c9d-f374-45cc-8075-e46cd2b90a7a" (reference "#PWR8231") (unit 1))))
+	)
 	(wire (pts (xy 116.84 247.65) (xy 127 247.65)) (stroke (width 0) (type default)) (uuid "045f1d2e-de52-4000-972f-2eb0e3df501e"))
 	(label "FW12_LED_5V" (at 127 247.65 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "0606b185-93ed-4359-935c-6b9d14efbba6"))
 	(symbol (lib_id "Transistor_FET:Q_NMOS_GSD") (at 110.49 266.7 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "d1ba56c4-1bea-49e1-ba9b-639760d7265f")
@@ -25509,7 +25491,12 @@
 	(wire (pts (xy 105.41 266.7) (xy 100.33 266.7)) (stroke (width 0) (type default)) (uuid "a834d43f-4521-4438-8fa4-976ed38b8476"))
 	(label "GPIO9" (at 100.33 266.7 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "95a06e10-f158-4ca9-af10-3a9d8b0cb74b"))
 	(wire (pts (xy 113.03 271.78) (xy 113.03 276.86)) (stroke (width 0) (type default)) (uuid "e507191b-1bb6-4050-af5f-cd0a45a90c30"))
-	(global_label "GND" (shape passive) (at 113.03 276.86 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "a4cd0e92-8816-497d-987e-f3d1652c1109"))
+	(symbol (lib_id "power:GND") (at 113.03 276.86 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "a4cd0e92-8816-497d-987e-f3d1652c1109")
+		(property "Reference" "#PWR8232" (at 113.03 276.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 113.03 281.305 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "bbc9665d-f319-4cab-8d14-11b826b0175b"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/144d5c9d-f374-45cc-8075-e46cd2b90a7a" (reference "#PWR8232") (unit 1))))
+	)
 	(wire (pts (xy 113.03 261.62) (xy 113.03 256.54)) (stroke (width 0) (type default)) (uuid "2bf82cd2-8c0b-4347-9286-462eb46c1542"))
 	(label "FW12_LED_PWM" (at 113.03 256.54 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "5361a8b9-73b6-4fb3-a280-81a3b6f6d9c6"))
 	(symbol (lib_id "Device:R") (at 143.51 266.7 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "1938e617-92e3-48e3-85b4-23310842ae37")
@@ -25526,14 +25513,13 @@
 	(wire (pts (xy 143.51 262.89) (xy 143.51 257.81)) (stroke (width 0) (type default)) (uuid "19545fc4-4e8d-46a0-9bec-210cd424aa93"))
 	(label "GPIO9" (at 143.51 257.81 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "72a935dd-f332-4a97-8308-2c4e72246eb0"))
 	(wire (pts (xy 143.51 270.51) (xy 143.51 275.59)) (stroke (width 0) (type default)) (uuid "6bdad851-b9ca-4309-b559-bb4c42175826"))
-	(global_label "GND" (shape passive) (at 143.51 275.59 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "e309cdde-8e39-40d6-ad12-31d897be708b"))
+	(symbol (lib_id "power:GND") (at 143.51 275.59 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "e309cdde-8e39-40d6-ad12-31d897be708b")
+		(property "Reference" "#PWR8233" (at 143.51 275.59 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 143.51 280.035 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "9a14629c-d549-478a-b877-4fcf87ceb8e5"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/144d5c9d-f374-45cc-8075-e46cd2b90a7a" (reference "#PWR8233") (unit 1))))
+	)
 	(text "J11 pin 6 goes to U1 GPIO7 (pin 10). Pressing the button shorts J11 pin 6 to pin 4 (GND)." (exclude_from_sim no) (at 101.6 282.575 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b437362a-ce89-4801-a5a9-117000a44252"))
-	(wire (pts (xy 39.37 218.44) (xy 45.72 218.44)) (stroke (width 0) (type default)) (uuid "0dd14c30-0424-461a-98b2-3a6d5b50da29"))
-	(global_label "FPR_USB_D+" (shape passive) (at 45.72 218.44 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "ea3ee5bc-6194-4e1a-8736-d019dc43cc54"))
-	(wire (pts (xy 39.37 223.52) (xy 45.72 223.52)) (stroke (width 0) (type default)) (uuid "82dda5ca-ed24-4725-9ffd-6a54b38b3624"))
-	(global_label "FPR_USB_D-" (shape passive) (at 45.72 223.52 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "22f774af-e8f1-498b-aa84-f551c184d21b"))
-	(wire (pts (xy 39.37 228.6) (xy 45.72 228.6)) (stroke (width 0) (type default)) (uuid "7361a08f-5772-430c-9e67-bbae44c4f415"))
-	(global_label "FW12_FPR_3V3" (shape passive) (at 45.72 228.6 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "4a908dca-82fd-4ec5-ae68-4f50559a7ceb"))
 	(symbol (lib_id "Power_Protection:TPD2EUSB30") (at 204.47 238.76 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "b5b45e42-e4e7-4a5e-84fb-6ac2969ff3b7")
 		(property "Reference" "D51" (at 204.47 228.6 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "TPD2EUSB30DRTR-TP" (at 204.47 231.14 0) (effects (font (size 1.27 1.27))))
@@ -25551,7 +25537,12 @@
 	(wire (pts (xy 214.63 238.76) (xy 220.98 238.76)) (stroke (width 0) (type default)) (uuid "d1b98b23-170d-4ef7-99bf-1702359342cf"))
 	(global_label "FPR_USB_D-" (shape passive) (at 220.98 238.76 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "c5295d94-bf24-43a5-9a38-2e3a5dd1d8ee"))
 	(wire (pts (xy 204.47 248.92) (xy 204.47 255.27)) (stroke (width 0) (type default)) (uuid "81262989-06f4-434a-9cae-b5b041de024b"))
-	(global_label "GND" (shape passive) (at 204.47 255.27 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "fdf5030e-c7cf-4d14-8e3f-942a8d1103d4"))
+	(symbol (lib_id "power:GND") (at 204.47 255.27 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "fdf5030e-c7cf-4d14-8e3f-942a8d1103d4")
+		(property "Reference" "#PWR8234" (at 204.47 255.27 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 204.47 259.715 0) (effects (font (size 1.02 1.02))))
+		(pin "1" (uuid "1f0e9659-e535-4cd7-9af3-46d16d8336f8"))
+		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/144d5c9d-f374-45cc-8075-e46cd2b90a7a" (reference "#PWR8234") (unit 1))))
+	)
 	(text "Fingerprint USB 2.0 ESD protection" (exclude_from_sim no) (at 171.45 218.44 0) (effects (font (size 1.52 1.52) (bold yes)) (justify left)) (uuid "88c81099-3516-471b-9d95-c368d68a6806"))
 	(text "J11 pin 1 is D+, pin 3 is D− and pin 5 is switched 3.3 V." (exclude_from_sim no) (at 171.45 259.08 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "fd24e1bf-32a1-457a-ab55-4f9e1ce4ec6a"))
 	(embedded_fonts no)
