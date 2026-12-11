@@ -965,6 +965,22 @@
     [
       "a6f9a9c4-0296-4f97-9a13-3262864801cf",
       "framework_power"
+    ],
+    [
+      "45fd8e24-174f-402a-bea5-9d649b41e222",
+      "framework_slot_3"
+    ],
+    [
+      "c8b5c4b7-3adb-4bbb-8bb9-d15556c9246f",
+      "framework_slot_4"
+    ],
+    [
+      "52e583c0-c119-448c-981f-09b0353b783c",
+      "charger_input"
+    ],
+    [
+      "283c036d-7f86-46a1-abd7-394e01424b9f",
+      "usb_hub_internal"
     ]
   ],
   "text_variables": {},
