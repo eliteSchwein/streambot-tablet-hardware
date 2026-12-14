@@ -598,7 +598,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "${PROJECTNAME}_BOM.csv",
+    "bom_export_filename": "outputs/${PROJECTNAME}_BOM.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -632,7 +632,7 @@
           "show": true
         },
         {
-          "group_by": false,
+          "group_by": true,
           "label": "Value",
           "name": "Value",
           "show": true
@@ -644,10 +644,10 @@
           "show": false
         },
         {
-          "group_by": false,
+          "group_by": true,
           "label": "Footprint",
           "name": "Footprint",
-          "show": false
+          "show": true
         },
         {
           "group_by": true,
@@ -719,12 +719,12 @@
           "group_by": false,
           "label": "manufacturer",
           "name": "manufacturer",
-          "show": true
+          "show": false
         },
         {
-          "group_by": false,
-          "label": "manufacturer_pn",
-          "name": "manufacturer_pn",
+          "group_by": true,
+          "label": "MPN",
+          "name": "MPN",
           "show": true
         },
         {
@@ -764,10 +764,10 @@
           "show": false
         },
         {
-          "group_by": true,
+          "group_by": false,
           "label": "part_uid",
           "name": "part_uid",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -833,18 +833,30 @@
           "group_by": false,
           "label": "Description",
           "name": "Description",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
           "label": "xdata2",
           "name": "xdata2",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
           "label": "xdata1",
           "name": "xdata1",
+          "show": false
+        },
+        {
+          "group_by": true,
+          "label": "LCSC Part #",
+          "name": "LCSC Part #",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "JLCPCB Library",
+          "name": "JLCPCB Library",
           "show": true
         }
       ],
@@ -895,7 +907,7 @@
       "workbook_filename": ""
     },
     "page_layout_descr_file": "",
-    "plot_directory": "",
+    "plot_directory": "outputs/",
     "reuse_designators": true,
     "space_save_all_events": true,
     "spice_adjust_passive_values": false,
@@ -923,6 +935,14 @@
       "streamding-board"
     ],
     [
+      "70179888-c451-4bad-a35b-1ba68ae72cf0",
+      "battery_protection"
+    ],
+    [
+      "52e583c0-c119-448c-981f-09b0353b783c",
+      "charger_input"
+    ],
+    [
       "144d5c9d-f374-45cc-8075-e46cd2b90a7a",
       "rp2350"
     ],
@@ -931,24 +951,56 @@
       "cm5"
     ],
     [
+      "f0d39a71-3eb8-4faf-9ba7-4d6996ba6aba",
+      "cm5_lighting"
+    ],
+    [
       "c342e41f-1425-4a1d-855b-c9d271da9aa5",
       "usb_pd"
     ],
     [
-      "70179888-c451-4bad-a35b-1ba68ae72cf0",
-      "battery_protection"
+      "701b05cb-9a97-4922-9da7-ba596f3d6452",
+      "pd_power_mux"
     ],
     [
       "8d925f6e-d6a9-4172-8990-52541a0e1152",
       "battery_charger"
     ],
     [
+      "e770f2af-7eaf-4937-9023-72b6a075d822",
+      "power_rails"
+    ],
+    [
+      "52f90c95-9ee1-459e-8daf-4e75f71e42d2",
+      "display_panel"
+    ],
+    [
+      "03f97fd8-3f9a-4091-8283-ceb29774fb8c",
+      "display_backlight"
+    ],
+    [
       "48523a65-c4c3-4bc4-a5e8-5e863b6b8202",
       "m2_wifi"
     ],
     [
+      "e6a11fd3-c278-4024-b593-6fec98645f3a",
+      "m2_wifi_io"
+    ],
+    [
       "46f2dee5-28bc-4c50-aefb-dbed5e7b14ff",
       "usb_hub"
+    ],
+    [
+      "9ee6a25d-ef42-4e2a-be82-423a50bae6bb",
+      "usb_hub_power"
+    ],
+    [
+      "283c036d-7f86-46a1-abd7-394e01424b9f",
+      "usb_hub_internal"
+    ],
+    [
+      "a6f9a9c4-0296-4f97-9a13-3262864801cf",
+      "framework_power"
     ],
     [
       "3bfca8de-b208-4155-b8c3-2a73c69710f6",
@@ -959,32 +1011,12 @@
       "framework_slot_2"
     ],
     [
-      "9ee6a25d-ef42-4e2a-be82-423a50bae6bb",
-      "usb_hub_power"
-    ],
-    [
-      "a6f9a9c4-0296-4f97-9a13-3262864801cf",
-      "framework_power"
-    ],
-    [
       "45fd8e24-174f-402a-bea5-9d649b41e222",
       "framework_slot_3"
     ],
     [
       "c8b5c4b7-3adb-4bbb-8bb9-d15556c9246f",
       "framework_slot_4"
-    ],
-    [
-      "52e583c0-c119-448c-981f-09b0353b783c",
-      "charger_input"
-    ],
-    [
-      "283c036d-7f86-46a1-abd7-394e01424b9f",
-      "usb_hub_internal"
-    ],
-    [
-      "e770f2af-7eaf-4937-9023-72b6a075d822",
-      "power_rails"
     ]
   ],
   "text_variables": {},

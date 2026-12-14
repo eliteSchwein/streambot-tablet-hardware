@@ -5,3 +5,7 @@ _autosave-*
 fp-info-cache
 ~*.lck
 *.kicad_prl
+
+# Local KiCad check reports and compiled overlays.
+/outputs/*.rpt
+*.dtbo

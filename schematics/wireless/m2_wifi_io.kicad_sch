@@ -1883,7 +1883,7 @@
 	(text "M.2 Key E optional interfaces" (exclude_from_sim no) (at 22.86 19.05 0) (effects (font (size 2.54 2.54) (bold yes)) (justify left)) (uuid "54efd2d3-ba79-40eb-b72b-bde3c1164a55"))
 	(polyline (pts (xy 22.86 24.13) (xy 396.24 24.13)) (stroke (width 0.254) (type solid)) (fill (type none)) (uuid "d9163646-46d8-4f37-a6bf-2f0e1306d207"))
 	(text "Leave the solder jumpers open for AX210. Close only the links for interfaces supported by the installed 1.8 V card." (exclude_from_sim no) (at 22.86 33.02 0) (effects (font (size 1.52 1.52) (bold yes)) (justify left)) (uuid "b75317bf-497d-4a6e-acd3-55482002cdc5"))
-	(text "CM5 uses RP1 SDIO0, UART4, I²C3 and I²S. Configure the pin mux for the selected module." (exclude_from_sim no) (at 22.86 39.37 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "cbfe1dab-7f39-4b6a-8d14-86068c6d63e4"))
+	(text "CM5 uses RP1 SDIO0, UART2, I²C3 and I²S. Configure the pin mux for the selected module." (exclude_from_sim no) (at 22.86 39.37 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "cbfe1dab-7f39-4b6a-8d14-86068c6d63e4"))
 	(text "SDIO" (exclude_from_sim no) (at 59.69 52.07 0) (effects (font (size 1.52 1.52) (bold yes)) (justify left)) (uuid "2dfedcd9-9b2b-487d-997b-f57ef5eae17b"))
 	(symbol (lib_id "Logic_LevelTranslator:TXS0108EPW") (at 91.44 107.95 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "382b180e-e97f-4cac-ba88-477587708f8e")
 		(property "Reference" "U50" (at 91.44 77.47 0) (effects (font (size 1.27 1.27))))

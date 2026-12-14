@@ -2615,7 +2615,7 @@
 	(text "J12 uses a separate 103AT-2 on the cells. J10 is the pack gauge sensor." (exclude_from_sim no) (at 224.79 232.41 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "98601d43-b96a-4268-9d39-36e40b9feb11"))
 	(text "8.34 V nominal CV, 4.0 A CC target. Pack ceiling 8.40 V (4.20 V per group)." (exclude_from_sim no) (at 22.86 245.11 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c5ab1ec1-2263-4ab6-9090-509745d4a20c"))
 	(text "Configure the pack gauge for charge inhibit outside 0–45 °C; commission with R52 open." (exclude_from_sim no) (at 22.86 251.46 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "decbca22-70c7-45b1-8bf6-212555a9d898"))
-	(text "See USB-PD-commissioning.md for EEPROM and pack-gauge settings." (exclude_from_sim no) (at 22.86 257.81 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "934edbf7-0d8e-4cb0-8f62-07977ed7f1e8"))
+	(text "See docs/USB-PD-commissioning.md for EEPROM and pack-gauge settings." (exclude_from_sim no) (at 22.86 257.81 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "934edbf7-0d8e-4cb0-8f62-07977ed7f1e8"))
 	(text "Battery charger" (exclude_from_sim no) (at 22.86 19.05 0) (effects (font (size 2.54 2.54) (bold yes)) (justify left)) (uuid "1c66c5b5-4f3f-440a-89d4-a657ddd87497"))
 	(polyline (pts (xy 22.86 24.13) (xy 396.24 24.13)) (stroke (width 0.254) (type solid)) (fill (type none)) (uuid "150317ab-8349-46d5-9bb4-5a912cdd180c"))
 	(symbol (lib_id "power:GND") (at 96.52 67.31 270) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "95c639c2-13d0-4b78-bc94-af694f47953c")

@@ -1195,7 +1195,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "NexFET Power MOSFET N-MOS"
+			(property "ki_keywords" "Texas Instruments TI N-MOS Single"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2760,7 +2760,7 @@
 	(hierarchical_label "GPIO2" (shape bidirectional) (at 283.21 157.48 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "3e861a7d-29c3-4f83-9a33-ba07a063aa6f"))
 	(text "I²C1 to RP2350A" (exclude_from_sim no) (at 242.57 148.59 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6a64e952-2170-4181-828b-6716493aaba2"))
 	(text "Program and verify pack protection, balancing and NTC limits before connecting cells." (exclude_from_sim no) (at 22.86 198.12 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2d4a3b2e-ff34-4285-8db9-5cf34b68d2df"))
-	(text "5 V system regulator" (exclude_from_sim no) (at 22.86 207.01 0) (effects (font (size 1.52 1.52) (bold yes)) (justify left)) (uuid "5a0bb146-e48f-4b59-948b-6a3d22c26bd1"))
+	(text "5 V standby regulator" (exclude_from_sim no) (at 22.86 207.01 0) (effects (font (size 1.52 1.52) (bold yes)) (justify left)) (uuid "5a0bb146-e48f-4b59-948b-6a3d22c26bd1"))
 	(symbol (lib_id "Regulator_Switching:AP63205WU") (at 73.66 226.06 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "451e1bcb-6c52-40d9-be28-8fed8aa74af8")
 		(property "Reference" "U7" (at 73.66 213.36 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "AP63205WU-7" (at 73.66 215.9 0) (effects (font (size 1.27 1.27))))
@@ -3033,7 +3033,7 @@
 		(pin "1" (uuid "1c939c44-7221-4986-8272-f2e102a87884"))
 		(instances (project "streamding-board" (path "/94683f5c-9cd9-448e-be96-9792537b5cb8/70179888-c451-4bad-a35b-1ba68ae72cf0" (reference "#PWR8020") (unit 1))))
 	)
-	(text "CHARGER_SYS supplies standby power and the two system bucks." (exclude_from_sim no) (at 205.74 223.52 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "16107cf3-7ff5-4b22-ba82-a1332235d8cc"))
+	(text "CHARGER_SYS supplies standby power and the three system bucks." (exclude_from_sim no) (at 205.74 223.52 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "16107cf3-7ff5-4b22-ba82-a1332235d8cc"))
 	(text "VBUS is the always-on 5 V rail for the RP2350 and charger controls." (exclude_from_sim no) (at 205.74 228.6 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2c5b0e07-8ce5-4fc1-96da-7f3e9d3f3845"))
 	(text "Battery protection" (exclude_from_sim no) (at 22.86 19.05 0) (effects (font (size 2.54 2.54) (bold yes)) (justify left)) (uuid "fcbf4b7f-dc2f-421d-86fa-46d8ba9d01fa"))
 	(polyline (pts (xy 22.86 24.13) (xy 396.24 24.13)) (stroke (width 0.254) (type solid)) (fill (type none)) (uuid "9be7acca-2856-4a7f-b7a8-a916e610638c"))
